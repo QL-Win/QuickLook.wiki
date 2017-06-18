@@ -1,4 +1,3 @@
-
 QuickLook is standing on shoulders of several open-source libraries, named
 
  - [AvalonEdit](https://github.com/icsharpcode/AvalonEdit): the WPF-based text editor component used in SharpDevelop
