@@ -8,6 +8,7 @@ QuickLook is standing on shoulders of several open-source libraries, named
  - [Font-Awesome-WPF](https://github.com/charri/Font-Awesome-WPF): WPF & UWP controls for the iconic font and CSS toolkit Font Awesome
  - [github-markdown-css](https://github.com/sindresorhus/github-markdown-css): The minimal amount of CSS to replicate the GitHub Markdown style
  - [ImageMagick](http://www.imagemagick.org): convert, edit, or compose bitmap images
+ - [JQuery Automatic Table of Contents](https://codepen.io/jtojnar/full/Juiop), generate ToC from Html tags on the fly
  - [Magick.NET](https://github.com/dlemstra/Magick.NET): The .NET wrapper for the ImageMagick library
  - [markdown-it](https://github.com/markdown-it/markdown-it): markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
  - [MSGReader](https://sicos1977.github.io/MSGReader/): C# Outlook MSG file reader without the need for Outlook
