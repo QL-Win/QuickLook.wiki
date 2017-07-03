@@ -4,7 +4,7 @@ QuickLook is standing on shoulders of several open-source libraries, named
  - [dcraw](http://www.cybercom.net/~dcoffin/dcraw/): decoding raw digital photos in Linux
  - [ExifLib](https://www.codeproject.com/Articles/36342/ExifLib-A-Fast-Exif-Data-Extractor-for-NET): a fast Exif data extractor for .NET 2.0+
  - [FFmpeg](https://ffmpeg.org/): a complete, cross-platform solution to record, convert and stream audio and video
- - [FFmpegMediaElement](https://github.com/unosquare/ffmediaelement/tree/master/Unosquare.FFmpegMediaElement): WPF MediaElement replacement based on FFmpeg
+ - [FFmpegMediaElement](https://github.com/unosquare/ffmediaelement): WPF MediaElement replacement based on FFmpeg
  - [Font-Awesome-WPF](https://github.com/charri/Font-Awesome-WPF): WPF & UWP controls for the iconic font and CSS toolkit Font Awesome
  - [github-markdown-css](https://github.com/sindresorhus/github-markdown-css): The minimal amount of CSS to replicate the GitHub Markdown style
  - [ImageMagick](http://www.imagemagick.org): convert, edit, or compose bitmap images
