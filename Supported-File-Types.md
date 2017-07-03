@@ -1,4 +1,4 @@
- - Images: e.g. `.png`, `.jpg`, `.bmp`, `.gif`, `.psd` and Camera RAW formats
+ - Images: `.png`, `.jpg`, `.bmp`, `.gif`, `.psd`, Camera RAW and so on.
  - Compressed archives: `.zip`, `.rar`, `.tar.gz`, `.7z` etc.
  - Pdf file
  - All kinds of text files (determined by file content)
