@@ -8,5 +8,5 @@
  - Comma-separated values file (`.csv`)
  - Email and Outlook Email files (`.eml` and `.msg`)
  - HTML files (`.htm`, `.html`)
- - Markdown file (`.md`)
+ - Markdown file (`.md`, `.markdown`)
  - Other files and folders will be shown in a information box
