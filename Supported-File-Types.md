@@ -5,6 +5,8 @@
  - Microsoft Word (`.doc`, `.docx`), Excel (`.xls`, `.xlsx`) and PowerPoint (`.ppt`, `.pptx`) files (requires MS Office installation)
  - OpenDocument (`odt`, `.ods` and `.odp`) files (requires MS Office installation)
  - Video files (`.mp4`, `.mkv`, `.m2ts` etc.)
+ - Comma-separated values file (`.csv`)
+ - Email and Outlook Email files (`.eml` and `.msg`)
  - HTML files (`.htm`, `.html`)
  - Markdown file (`.md`)
  - Other files and folders will be shown in a information box
