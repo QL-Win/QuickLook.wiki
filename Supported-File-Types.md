@@ -1,7 +1,6 @@
  - Images: `.png`, `.jpg`, `.bmp`, `.gif`, `.psd`, Camera RAW and so on.
  - Compressed archives: `.zip`, `.rar`, `.tar.gz`, `.7z` etc.
- - Pdf file
- - All kinds of text files (determined by file content)
+ - `.pdf` file
  - Microsoft Word (`.doc`, `.docx`), Excel (`.xls`, `.xlsx`) and PowerPoint (`.ppt`, `.pptx`) files (requires MS Office installation)
  - OpenDocument (`odt`, `.ods` and `.odp`) files (requires MS Office installation)
  - Video files (`.mp4`, `.mkv`, `.m2ts` etc.)
@@ -9,4 +8,5 @@
  - Email and Outlook Email files (`.eml` and `.msg`)
  - HTML files (`.htm`, `.html`)
  - Markdown file (`.md`, `.markdown`)
+ - All kinds of text files (determined by file content)
  - Other files and folders will be shown in a information box
