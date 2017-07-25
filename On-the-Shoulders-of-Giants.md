@@ -16,9 +16,8 @@ QuickLook is standing on shoulders of several open-source libraries, named
  - [MuPdf](https://mupdf.com/): lightweight PDF, XPS, and E-book viewer
  - [PreviewHandlerHost](http://www.brad-smith.info/blog/archives/79): IPreviewHandler Revisited
  - [SharpCompress](https://github.com/adamhathcock/sharpcompress): a fully managed C# library to deal with many compression types and formats
- - [SimpleHelpers.FileEncoding](http://khalidsalomao.github.io/SimpleHelpers.Net/): detect any text file charset encoding using Mozilla Charset Detector (UDE.CSharp)
  - [Sumatra PDF](https://www.sumatrapdfreader.org): a PDF, ePub, MOBI, CHM, XPS, DjVu, CBZ, CBR reader for Windows
- - [ude](https://github.com/errepi/ude): a C# port of Mozilla Universal Charset Detector
+ - [UTF-unknown](https://github.com/CharsetDetector/UTF-unknown): charset detector build in C# - .NET standard 1.0 & .NET 4+
  - [WpfWebBrowserWrapper](https://www.codeproject.com/Articles/555302/A-better-WPF-Browser-Control-IE-Wrapper): a better WPF-Browser-Control (IE-Wrapper)
  - [XamlAnimatedGif](https://github.com/XamlAnimatedGif/XamlAnimatedGif): a simple library to display animated GIF images in XAML apps
  
