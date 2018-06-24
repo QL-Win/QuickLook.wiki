@@ -1,6 +1,6 @@
  - Almost all image formats: `.png`, `.apng`, `.jpg`, `.bmp`, `.gif`, `.psd`, Camera RAW, ...
  - Compressed archives: `.zip`, `.rar`, `.tar.gz`, `.7z`, etc.
- - `.pdf` file
+ - `.pdf` and `.ai` file
  - Microsoft Word (`.doc`, `.docx`), Excel (`.xls`, `.xlsx`) and PowerPoint (`.ppt`, `.pptx`) files (requires MS Office installation)
  - OpenDocument (`odt`, `.ods` and `.odp`) files (requires MS Office installation)
  - Almost all audio and video formats: `.mp4`, `.mkv`, `.m2ts`, `.ogg`, `.mp3`, `.m4a`, etc.
