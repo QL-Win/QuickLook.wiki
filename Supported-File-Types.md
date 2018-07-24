@@ -7,6 +7,7 @@
  - Comma-separated values file (`.csv`)
  - Email and Outlook Email files (`.eml` and `.msg`)
  - HTML files (`.htm`, `.html`)
+ - EPUB books (`.epub`)
  - Markdown file (`.md`, `.markdown`)
  - All kinds of text files (determined by file content)
  - Other files and folders will be shown in a information box
