@@ -1,3 +1,4 @@
+_If you have developed a new plugin, feel free to add it here._
 
 **EpubViewer** [Home](https://github.com/QL-Win/QuickLook.Plugin.EpubViewer), [Download](https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases): View `.epub` ebooks.
 
