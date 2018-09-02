@@ -5,7 +5,7 @@
 
 ***
 
-**To install or upgrade a plugin?**
+**To install or upgrade a plugin**
 
 _Upgradation has the same procedure._
 
