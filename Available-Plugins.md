@@ -21,3 +21,7 @@ _Upgradation has the same procedure._
     * (For `.msi` and `.zip` version) `%APPDATA%\pooi.moe\QuickLook\QuickLook.Plugin` folder.
     *  (For Windows Store version)`%LOCALAPPDATA%\Packages\21090PaddyXu.QuickLook_egxr34yet59cg\LocalCache\Roaming\pooi.moe\QuickLook\QuickLook.Plugin` folder.
 3. You should find several folders. Remove the one you do not want to use.
+
+**To develop a new plugin**
+
+See https://github.com/QL-Win/QuickLook/wiki/Integration-and-Development.
