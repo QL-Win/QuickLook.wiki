@@ -1,13 +1,10 @@
  - Almost all image formats: `.png`, `.apng`, `.jpg`, `.bmp`, `.gif`, `.psd`, Camera RAW, ...
  - Compressed archives: `.zip`, `.rar`, `.tar.gz`, `.7z`, etc.
  - `.pdf` and `.ai` file
- - Microsoft Word (`.doc`, `.docx`), Excel (`.xls`, `.xlsx`) and PowerPoint (`.ppt`, `.pptx`) files (requires MS Office installation)
- - OpenDocument (`odt`, `.ods` and `.odp`) files (requires MS Office installation)
  - Almost all audio and video formats: `.mp4`, `.mkv`, `.m2ts`, `.ogg`, `.mp3`, `.m4a`, etc.
  - Comma-separated values file (`.csv`)
  - Email and Outlook Email files (`.eml` and `.msg`)
  - HTML files (`.htm`, `.html`)
- - EPUB books (`.epub`)
  - Markdown file (`.md`, `.markdown`)
  - All kinds of text files (determined by file content)
- - Other files and folders will be shown in a information box
+ - ... as well as plugins: https://github.com/QL-Win/QuickLook/wiki/Available-Plugins
