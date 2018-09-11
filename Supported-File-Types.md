@@ -7,4 +7,4 @@
  - HTML files (`.htm`, `.html`)
  - Markdown file (`.md`, `.markdown`)
  - All kinds of text files (determined by file content)
- - and even more with the help of installable [plugins](../Available-Plugins)
+ - ...and even more with the help of installable [plugins](Available-Plugins)
