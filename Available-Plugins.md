@@ -1,8 +1,16 @@
 ## List of plugins
 Plugin | Downloadlink | Description
------- | ------------ | -----------
-[**EpubViewer**](https://github.com/QL-Win/QuickLook.Plugin.EpubViewer) | [Download](https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases) | View `.epub` ebooks.
-[**OfficeViewer**](https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer) | [Download](https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer/releases) | View `Word`, `Excel`, and `PowerPoint` files without installing MS Office.
+------ | :----------: | -----------
+**[EpubViewer]** | [Download][1] | View `.epub` ebooks
+**[OfficeViewer]** | [Download][2] | View `Word`, `Excel`, and `PowerPoint` files without installing MS Office
+**[HelixViewer]** | [Download][3] | A plugin for viewing 3D models **!Beta & different installation procedure!**
+
+[EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
+[1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
+[OfficeViewer]: https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer
+[2]: https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer/releases
+[HelixViewer]: https://github.com/jeremyhart/QuickLook.Plugin.HelixViewer
+[3]: https://github.com/jeremyhart/QuickLook.Plugin.HelixViewer/raw/master/Build/Release/QuickLook.Plugin.HelixViewer.zip
 
 _If you have developed a new plugin, feel free to add it here._
 
@@ -12,7 +20,7 @@ _If you have developed a new plugin, feel free to add it here._
 2. Ensure QuickLook is currently running, select the file and press <key>Spacebar</key>.
 3. Click on the `Install` button, then restart QuickLook.
 
-_Note:_ Upgrading has the same procedure as installing
+_Note:_ Upgrading is the same procedure as installing
 
 ## How to remove a plugin
 
