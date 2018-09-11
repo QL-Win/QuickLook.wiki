@@ -1,4 +1,4 @@
-## Available plugins
+## List of plugins
 Plugin | Downloadlink | Description
 ------ | ------------ | -----------
 [**EpubViewer**](https://github.com/QL-Win/QuickLook.Plugin.EpubViewer) | [Download](https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases) | View `.epub` ebooks.
