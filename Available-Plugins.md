@@ -32,4 +32,4 @@ _Note:_ Upgrading is the same procedure as installing
 
 ## How to develop a new plugin
 
-See https://github.com/QL-Win/QuickLook/wiki/Integration-and-Development.
+See [Integration and Development](Integration-and-Development)
