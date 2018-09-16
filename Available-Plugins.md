@@ -1,5 +1,5 @@
 ## List of plugins
-Plugin | Downloadlink | Description
+Plugin | DL | Description
 ------ | :----------: | -----------
 **[EpubViewer] v1** | [Download][1] | View `.epub` ebooks
 **[OfficeViewer] v2** | [Download][2] | View `Word`, `Excel`, and `PowerPoint` files without installing MS Office
