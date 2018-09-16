@@ -1,8 +1,8 @@
 ## List of plugins
 Plugin | Downloadlink | Description
 ------ | :----------: | -----------
-**[EpubViewer]** | [Download][1] | View `.epub` ebooks
-**[OfficeViewer]** | [Download][2] | View `Word`, `Excel`, and `PowerPoint` files without installing MS Office
+**[EpubViewer] v1** | [Download][1] | View `.epub` ebooks
+**[OfficeViewer] v2** | [Download][2] | View `Word`, `Excel`, and `PowerPoint` files without installing MS Office
 **[HelixViewer]** | [Download][3] | A plugin for viewing 3D models **!Beta & different installation procedure!**
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
