@@ -3,7 +3,7 @@ Plugin | DL | Description
 ------ | :----------: | -----------
 **[EpubViewer] v1** | [Download][1] | View `.epub` ebooks
 **[OfficeViewer] v2** | [Download][2] | View `Word`, `Excel`, and `PowerPoint` files without installing MS Office
-**[HelixViewer]** | [Download][3] | A plugin for viewing 3D models **!Beta & different installation procedure!**
+**[HelixViewer]** | [Download][3] | A plugin for viewing 3D models
 **[FontViewer]** | [Download][4] | A plugin for viewing font files, supports .OTF & .TTF
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
@@ -11,7 +11,7 @@ Plugin | DL | Description
 [OfficeViewer]: https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer
 [2]: https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer/releases
 [HelixViewer]: https://github.com/jeremyhart/QuickLook.Plugin.HelixViewer
-[3]: https://github.com/jeremyhart/QuickLook.Plugin.HelixViewer/raw/master/Build/Release/QuickLook.Plugin.HelixViewer.zip
+[3]: https://github.com/jeremyhart/QuickLook.Plugin.HelixViewer/releases
 [FontViewer]:https://github.com/jeremyhart/QuickLook.Plugin.FontViewer
 [4]: https://github.com/jeremyhart/QuickLook.Plugin.FontViewer/releases
 _If you have developed a new plugin, feel free to add it here._
