@@ -1,12 +1,12 @@
 ## List of plugins
 Plugin | Last Update | DL | Description
 ------ | --------- | :----------: | -----------
-[EpubViewer] | v1: 2018-09-02 | [Link][1] | View `.epub` ebooks
-[OfficeViewer] | v3: 2019-04-04 | [Link][2] | View Office formats **without installing MS Office**
-[OfficeViewer-Native] | v1: 2019-03-31 | [Link][5] | View Office formats **when you have MS Office/WPS Office installed**
-[HelixViewer] | v1: 2018-04-24 | [Link][3] | A plugin for viewing 3D models
-[FontViewer] | v1: 2018-04-24 | [Link][4] | A plugin for viewing font files, supports `.otf` & `.ttf`
-[ShapefileViewer] | v1.0.1: 2019-01-12 | [Link][4] | Preview ESRI `.shp` Shapefiles
+[EpubViewer] v1 | 2018-09-02 | [Link][1] | View `.epub` ebooks
+[OfficeViewer] v3 | 2019-04-04 | [Link][2] | View Office formats **without installing MS Office**
+[OfficeViewer-Native] v1 | 2019-03-31 | [Link][5] | View Office formats **when you have MS Office/WPS Office installed**
+[HelixViewer] v1 | 2018-04-24 | [Link][3] | A plugin for viewing 3D models
+[FontViewer] v1 | 2018-04-24 | [Link][4] | A plugin for viewing font files, supports `.otf` & `.ttf`
+[ShapefileViewer] v1.0.1 | 2019-01-12 | [Link][4] | Preview ESRI `.shp` Shapefiles
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
