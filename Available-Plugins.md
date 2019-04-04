@@ -1,5 +1,5 @@
 ## List of plugins
-Plugin | Last Update | DL | Description
+Plugin | Last_Update | DL | Description
 ------ | --------- | :----------: | -----------
 [EpubViewer] v1 | 2018-09-02 | [Link][1] | View `.epub` ebooks
 [OfficeViewer] v3 | 2019-04-04 | [Link][2] | View Office formats **without installing MS Office**
