@@ -1,11 +1,12 @@
 ## List of plugins
-Plugin | DL | Description
------- | :----------: | -----------
-**[EpubViewer] v1** | [Download][1] | View `.epub` ebooks
-**[OfficeViewer] v3** | [Download][2] | View Office formats **without installing MS Office**
-**[OfficeViewer-Native] v1** | [Download][5] | View Office formats **when you have MS Office/WPS Office installed**
-**[HelixViewer]** | [Download][3] | A plugin for viewing 3D models
-**[FontViewer]** | [Download][4] | A plugin for viewing font files, supports .OTF & .TTF
+Plugin | Last Update | DL | Description
+------ | --- | :----------: | -----------
+**[EpubViewer]** | v1 2018-09-02 | [Link][1] | View `.epub` ebooks
+**[OfficeViewer]** | v3 2019-04-04 | [Link][2] | View Office formats **without installing MS Office**
+**[OfficeViewer-Native]** | v1 2019-03-31 | [Link][5] | View Office formats **when you have MS Office/WPS Office installed**
+**[HelixViewer]** | v1 2018-04-24 | [Link][3] | A plugin for viewing 3D models
+**[FontViewer]** | v1 2018-04-24 | [Link][4] | A plugin for viewing font files, supports `.otf` & `.ttf`
+**[ShapefileViewer]** | v1.0.1 2019-01-12 | [Link][4] | Preview ESRI `.shp` Shapefiles
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -17,6 +18,8 @@ Plugin | DL | Description
 [4]: https://github.com/jeremyhart/QuickLook.Plugin.FontViewer/releases
 [OfficeViewer-Native]:https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer-Native
 [5]: https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer-Native/releases
+[ShapefileViewer]:https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer
+[5]: https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer/releases
 
 
 _If you have developed a new plugin, feel free to add it here._
