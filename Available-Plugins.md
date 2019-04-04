@@ -2,7 +2,7 @@
 Plugin | DL | Description
 ------ | :----------: | -----------
 **[EpubViewer] v1** | [Download][1] | View `.epub` ebooks
-**[OfficeViewer] v2** | [Download][2] | View Office formats **without installing MS Office**
+**[OfficeViewer] v3** | [Download][2] | View Office formats **without installing MS Office**
 **[OfficeViewer-Native] v1** | [Download][5] | View Office formats **when you have MS Office/WPS Office installed**
 **[HelixViewer]** | [Download][3] | A plugin for viewing 3D models
 **[FontViewer]** | [Download][4] | A plugin for viewing font files, supports .OTF & .TTF
