@@ -9,7 +9,7 @@ Note that any plugin must be under the `QuickLook.Plugin` namespace and has the 
 
 ## Integrating with File Managers
 
-### From command line
+### From the command line
 
 *Note: does not work for Windows Store version of QuickLook*
 
@@ -18,41 +18,4 @@ Assign a custom hotkey that fires event `QuickLook.exe "C:\path\to\your\file.txt
 
 ### Via Named Pipe
 
-It is possible to send a message to the QuickLook's named pipe. Use the following method:
-
-```C#
-string PipeName = "QuickLook.App.Pipe." + WindowsIdentity.GetCurrent().User?.Value;
-string Toggle = "QuickLook.App.PipeMessages.Toggle";
-
-public static void SendMessage(string pipeMessage, string path = null)
-{
-    if (path == null)
-        path = "";
-
-    try
-    {
-        using (var client = new NamedPipeClientStream(".", PipeName, PipeDirection.Out))
-        {
-            client.Connect();
-
-            using (var writer = new StreamWriter(client))
-            {
-                writer.WriteLine($"{pipeMessage}|{path}");
-                writer.Flush();
-            }
-        }
-    }
-    catch (Exception e)
-    {
-        Debug.WriteLine(e.ToString());
-    }
-}
-```
-
-The code above can be used like this:
-```C#
-SendMessage(PipeMessages.Toggle, "C:\path\to\your\file.txt");
-```
-The preview window will be closed when the same message is sent for the second time.
-
-If the second message contains a different path, QuickLook will switch to preview the new path.
+Code sample here: https://github.com/QL-Win/QuickLook/issues/557
