@@ -9,13 +9,16 @@ Note that any plugin must be under the `QuickLook.Plugin` namespace and has the 
 
 ## Integrating with File Managers
 
-### From the command line
+### From the command line (MSI and ZIP version)
 
-*Note: does not work for Windows Store version of QuickLook*
+Assign a custom hotkey that fires event `QuickLook.exe "c:\a\path\here"`.
 
-Assign a custom hotkey that fires event `QuickLook.exe "C:\path\to\your\file.txt"`.
+### From the command line (Windows Store version)
+
+1. Download the helper: [Bridge.zip](https://github.com/QL-Win/QuickLook/files/3929358/Bridge.zip) (complied EXE & source code).
+2. Assign a custom hotkey that calls `Bridge.exe "c:\a\path\here"`.
 
 
-### Via Named Pipe
+### For developers
 
-Code sample here: https://github.com/QL-Win/QuickLook/issues/557
+Get the code sample from https://github.com/QL-Win/QuickLook/issues/557 or the above `Bridge.zip`.
