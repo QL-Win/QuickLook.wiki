@@ -6,6 +6,7 @@
  - Everything (since v0.2.1)
  - Directory Opus (since v0.2.1)
  - fman (Just choose the path to it on first f3 click)
+ - [Files UWP](https://www.microsoft.com/store/apps/9NGHP3DX8HDX)
 
 ### Notes
  - Because of the limitation of Windows Sandbox, the following two notes are not applicable to the Store version of QuickLook. Use `.msi` version instead.
