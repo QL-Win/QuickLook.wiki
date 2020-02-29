@@ -1,0 +1,1 @@
+(C) Copyright Quicklook for windows 2020. Your Use of the software is governed by the general public license 3.0.
