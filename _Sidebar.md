@@ -1,1 +1,1 @@
-Quickpad Brings The Preview Feature To Windows
+QuickLook Brings The Preview Feature To Windows
