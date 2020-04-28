@@ -7,7 +7,7 @@
  - Directory Opus (since v0.2.1)
  - fman (Just choose the path to it on first f3 click)
  - [Files UWP](https://www.microsoft.com/store/apps/9NGHP3DX8HDX)
- - [RX Explorer](https://www.microsoft.com/store/productId/9N88QBQKF2RS)
+ - [RX Explorer](https://www.microsoft.com/store/productId/9N88QBQKF2RS) (since v4.6.0)
 
 ### Notes
  - Because of the limitation of Windows Sandbox, the following two notes are not applicable to the Store version of QuickLook. In this case, you have to use a small tool to invoke QuickLook. Click [here](https://github.com/QL-Win/QuickLook/wiki/Integration-and-Development#from-the-command-line-msi-zip-and-windows-store-versions) for details.
