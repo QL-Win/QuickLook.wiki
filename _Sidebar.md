@@ -1,1 +1,0 @@
-QuickLook Brings The Preview Feature To Windows
