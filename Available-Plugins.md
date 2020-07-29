@@ -32,7 +32,7 @@ Plugin | Last Update | DL | Description
 [7]: https://github.com/QL-Win/QuickLook.Plugin.PostScriptViewer/releases
 
 [ApkViewer]:https://github.com/canheo136/QuickLook.Plugin.ApkViewer
-[8]: https://github.com/canheo136/QuickLook.Plugin.ApkViewer/releases/download/v1/QuickLook.Plugin.ApkViewer.qlplugin
+[8]: https://github.com/canheo136/QuickLook.Plugin.ApkViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin.
 
