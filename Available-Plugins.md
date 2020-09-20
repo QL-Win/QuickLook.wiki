@@ -3,7 +3,7 @@ Plugin | Last Update | DL | Description
 ------ | --------- | :----------: | -----------
 [EpubViewer] v1 | 2018-09-02 | [Link][1] | View `.epub` ebooks
 [OfficeViewer] v3 | 2019-04-04 | [Link][2] | View Office formats **without installing MS Office**
-[OfficeViewer-Native] v1 | 2019-03-30 | [Link][3] | View Office formats **when you have MS Office/WPS Office installed (See \*1 below)**
+[OfficeViewer-Native] v1 | 2019-03-30 | [Link][3] | View Office formats **when you have MS Office/WPS Office installed (use at your own risk, see \*1 below)**
 [HelixViewer] v1.0.1-beta | 2018-10-24 | [Link][4] | A plugin for viewing 3D models, supports `.stl`, `.obj`, `.3ds`, `.lwo` & `.ply`
 [FontViewer] v1.0.0 | 2018-10-23 | [Link][5] | A plugin for viewing font files, supports `.otf` & `.ttf`
 [ShapefileViewer] v1.0.1 | 2019-01-12 | [Link][6] | Preview ESRI `.shp` Shapefiles
@@ -34,7 +34,7 @@ Plugin | Last Update | DL | Description
 [ApkViewer]:https://github.com/canheo136/QuickLook.Plugin.ApkViewer
 [8]: https://github.com/canheo136/QuickLook.Plugin.ApkViewer/releases
 
-\*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin.
+\*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
 _If you have developed a new plugin, feel free to add it here._
 
