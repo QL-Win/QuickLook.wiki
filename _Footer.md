@@ -1,0 +1,1 @@
+(C) Copyright Quicklook For Windows 2020.
