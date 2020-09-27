@@ -49,9 +49,7 @@ _Note:_ Upgrading is the same procedure as installing
 ## How to remove a plugin
 
 1. Quit QuickLook.
-2. Navigate to
-    * (For `.msi` and `.zip` version) `%APPDATA%\pooi.moe\QuickLook\QuickLook.Plugin` folder.
-    * (For Windows Store version) `%LOCALAPPDATA%\Packages\21090PaddyXu.QuickLook_egxr34yet59cg\LocalCache\Roaming\pooi.moe\QuickLook\QuickLook.Plugin` folder.
+2. Navigate to the [data location](https://github.com/QL-Win/QuickLook/wiki/Differences-Between-Distributions#user-data-location).
 3. You should find several folders. Remove the one you do not want to use.
 
 ## How to develop a new plugin
