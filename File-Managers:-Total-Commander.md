@@ -7,17 +7,17 @@ Steps:
 1. Extracting portable QuickLook-3.6.10.zip from
 https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.zip
 to installation folder of Total Commander
-`%COMMANDER_PATH%\plugins\exe\QuickLook\QuickLook.exe`
+%COMMANDER_PATH%\plugins\exe\QuickLook\QuickLook.exe
 
 If  you don't need portability better use msi version QuickLook
 https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.msi
 
 2. In Total Commander - Options - Misc.
 2.1 Redefine hotkey Space
-2.2 Create and mapping new user command **em_QuickLook **with params:
+2.2 Create and mapping new user command **em_QuickLook ** with params:
+``Command: %COMMANDER_PATH%\plugins\exe\QuickLook\QuickLook.exe
+Parameters: %P%N``
 
-``Command: %COMMANDER_PATH%\plugins\exe\QuickLook\QuickLook.exe`
-`Parameters: %P%N``
 Done!
 
 ## Viewing by button in Total Commander button bar
