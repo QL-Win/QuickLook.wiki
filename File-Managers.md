@@ -2,7 +2,7 @@
 
  - Your Desktop
  - File Explorer windows
- - Open and Save File dialogues (requires QuickLook MSI/ZIP versions, not for Store version)
+ - Open and Save File dialogues (requires QuickLook MSI/ZIP versions, not Store version)
  - Everything
  - Directory Opus
  - fman (Just choose the path to it on first f3 click)
