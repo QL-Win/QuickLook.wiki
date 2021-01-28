@@ -3,7 +3,7 @@
  - Your Desktop
  - File Explorer windows
  - Open and Save File dialogues (requires QuickLook MSI/ZIP versions, not Store version)
- - Everything
+ - Everything (requires Everything being installed as a service)
  - Directory Opus
  - fman (Just choose the path to it on first f3 click)
  - [Files UWP](https://www.microsoft.com/store/apps/9NGHP3DX8HDX)
