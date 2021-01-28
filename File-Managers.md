@@ -10,12 +10,15 @@
  - [RX Explorer](https://www.microsoft.com/store/productId/9N88QBQKF2RS) (since v4.6.0)
 
 ### Total Commander
+Manual [Integrating QuickLook with Total commander](https://github.com/QL-Win/QuickLook/wiki/File-Managers:-Total-Commander)
+
 Thanks to flexible Total Commander settings, three integration options are possible:
 - Viewing by press Space key (or any other button)
 - Viewing by button in button bar
 - Viewing as external Viewer by press Alt+F3 (or Shift+F3 or F3)
+
 For selecting items <key>Insert</key> works instead of a <key>Spacebar</key>
-Manual [Integrating QuickLook with Total commander](https://github.com/QL-Win/QuickLook/wiki/File-Managers:-Total-Commander)
+
 
 ### Notes
  - Because of the limitation of Windows Sandbox, the following two notes are not applicable to the Store version of QuickLook. In this case, you have to use a small tool to invoke QuickLook. Click [here](https://github.com/QL-Win/QuickLook/wiki/Integration-and-Development#from-the-command-line-msi-zip-and-windows-store-versions) for details.
