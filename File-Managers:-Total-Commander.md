@@ -1,5 +1,5 @@
 # Integrating QuickLook with Total Commander
-Video instruction:
+### Video instruction
 ![TotalCmd-QuickLook](https://user-images.githubusercontent.com/44813357/106131942-5a0f8800-6174-11eb-997e-ad6989ab55c6.gif)
 
 ## Viewing by press Space key
@@ -14,8 +14,8 @@ If  you don't need portability better use msi version QuickLook
 https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.msi
 
 2. In Total Commander - Options - Misc.
-    1. Redefine hotkey **Space**
-    2. Create and mapping new user command with name **em_QuickLook** and params:
+     1. Redefine hotkey **Space**
+     2. Create and mapping new user command with name **em_QuickLook** and params:
 ```
 Command: %COMMANDER_PATH%\plugins\exe\QuickLook\QuickLook.exe
 Parameters: %P%N
