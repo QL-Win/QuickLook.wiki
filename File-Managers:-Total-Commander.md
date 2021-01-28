@@ -28,7 +28,7 @@ Parameters: %P%N
 ```
 Done!
 
-## Viewing by button in Total Commander button bar
+## Button in button bar
 Optional: to adding QuickLook button in Total Commander button bar
 Copy this text:
 ```
