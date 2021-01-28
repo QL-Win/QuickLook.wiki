@@ -28,6 +28,8 @@ Parameters: %P%N
 ```
 Internal Total Commander parameters **%P** and **%N** pass to QuickLook the path and file name under the cursor on the active panel.
 
+For selecting items **Insert** works instead of a Space key.
+
 Done!
 
 ## Button in button bar
