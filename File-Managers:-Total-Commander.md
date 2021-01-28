@@ -13,7 +13,7 @@ to installation folder of Total Commander
 If  you don't need portability better use msi version QuickLook
 https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.msi
 
-2. In Total Commander - Options - Misc.
+2. In Total Commander - Options - Misc
 2.1 Redefine hotkey Space
 2.2 Create and mapping new user command with name **em_QuickLook ** and params:
 ```
