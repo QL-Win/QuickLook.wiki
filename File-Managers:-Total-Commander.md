@@ -12,6 +12,7 @@ to installation folder of Total Commander
 ```
 If  you don't need portability better use msi version QuickLook
 https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.msi
+
 Then you can everywhere specify absolute paths like
 ```
 c:\Program Files\QuickLook\QuickLook.exe
