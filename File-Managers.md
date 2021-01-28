@@ -15,7 +15,7 @@ Manual [Integrating QuickLook with Total commander](https://github.com/QL-Win/Qu
 Thanks to flexible Total Commander settings, three integration options are possible:
 - Viewing by press Space key (or any other button)
 - Viewing by button in button bar
-- Viewing as external Viewer by press Alt+F3 (or Shift+F3 or F3)
+- Viewing as external Viewer by press Alt+F3)
 
 For selecting items <key>Insert</key> works instead of a <key>Spacebar</key>
 
