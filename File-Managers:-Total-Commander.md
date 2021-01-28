@@ -26,6 +26,7 @@ instead of relative paths like %COMMANDER_PATH%
 Command: %COMMANDER_PATH%\plugins\exe\QuickLook\QuickLook.exe
 Parameters: %P%N
 ```
+Internal Total Commander parameters **%P** and **%N** pass to QuickLook the path and file name under the cursor on the active panel.
 Done!
 
 ## Button in button bar
