@@ -6,7 +6,7 @@
  - Everything (requires Everything being installed as a service)
  - Directory Opus
  - fman (Just choose the path to it on first f3 click)
- - [Files UWP](https://www.microsoft.com/store/apps/9NGHP3DX8HDX)
+ - [Files](https://www.microsoft.com/store/apps/9NGHP3DX8HDX)
  - [RX Explorer](https://www.microsoft.com/store/productId/9N88QBQKF2RS) (since RX Explorer v4.6.0)
 
 ### Total Commander
