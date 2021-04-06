@@ -9,6 +9,7 @@ Plugin | Last Update | DL | Description
 [ShapefileViewer] v1.0.1 | 2019-01-12 | [Link][6] | Preview ESRI `.shp` Shapefiles
 [PostScriptViewer] v1 | 2020-05-10 | [Link][7] | Preview PostScript `.ps` and `.eps` files
 [ApkViewer] v1.3.1 | 2020-06-03 | [Link][8] | Preview Android package `.apk`
+[FitsViewer] v1.0 | 2021-04-06 | [Link][9] | Preview astrophotography FITS image (`.fits`, `.fit`)
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -33,6 +34,9 @@ Plugin | Last Update | DL | Description
 
 [ApkViewer]:https://github.com/canheo136/QuickLook.Plugin.ApkViewer
 [8]: https://github.com/canheo136/QuickLook.Plugin.ApkViewer/releases
+
+[FitsViewer]:https://github.com/siyu6974/QuickLook.Plugin.FitsViewer
+[9]: https://github.com/siyu6974/QuickLook.Plugin.FitsViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
