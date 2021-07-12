@@ -7,6 +7,6 @@
   - [[Total Commander]]
 # Advanced
 - [[Advanced configurations]]
-- [[Integration and Development]]
+- [[Develop, build and integrate]]
 # Credits
 - [[On the Shoulders of Giants]]
