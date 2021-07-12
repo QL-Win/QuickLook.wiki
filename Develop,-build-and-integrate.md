@@ -18,7 +18,16 @@ Assign a custom hotkey that fires event `QuickLook.exe "c:\a\path\here"`.
 1. Download the helper: [Bridge.zip](https://github.com/QL-Win/QuickLook/files/3929358/Bridge.zip) (complied EXE & source code).
 2. Assign a custom hotkey that calls `Bridge.exe "c:\a\path\here"`.
 
-
 ### For developers
 
 Get the code sample from https://github.com/QL-Win/QuickLook/issues/557 or the above `Bridge.zip`.
+
+## Build the code yourself
+
+1. Install Git and VS2019.
+2. Install WiX and VS2019 extension: https://wixtoolset.org/releases/.
+2. Clone this repo, do remember to clone submodules (for QuickLook.Common).
+3. Set PowerShell execution policy to `unrestricted` ([how-to](https://www.mssqltips.com/sqlservertip/2702/setting-the-powershell-execution-policy/)). 
+4. Double-click on *QuickLook.sln*, select build profile `Release`, and build the solution.
+5. Find a MSI packages under `Build/`.
+6. If you want a ZIP package, run the script at `Scripts/pack-zip.ps1`.
