@@ -14,7 +14,7 @@ Default is `True` (show the icon).
 
 #### Enable/disable window transparency (since v3.6.11-23)
 
-Default is `True` (use transparency).
+Default is `True` (enable transparency).
 
 * To disable transparency, write: `<UseTransparency>False</UseTransparency>`.
 * To enable transparency, write: `<UseTransparency>True</UseTransparency>` or delete the existing line.
