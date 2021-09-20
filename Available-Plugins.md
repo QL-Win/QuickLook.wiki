@@ -62,4 +62,4 @@ _Note:_ Upgrading is the same procedure as installing
 
 ## How to develop a new plugin
 
-See [Integration and Development](Integration-and-Development)
+See [Integration and Development](Develop%2C-build-and-integrate)
