@@ -1,4 +1,4 @@
-QuickLook is standing on shoulders of several open-source libraries, named
+QuickLook can't possible without these open-source libraries.
 
  - [AvalonEdit](https://github.com/icsharpcode/AvalonEdit): the WPF-based text editor component used in SharpDevelop
  - [CsvHelper](https://joshclose.github.io/CsvHelper/): reading and writing CSV files. Extremely fast, flexible and easy to use
