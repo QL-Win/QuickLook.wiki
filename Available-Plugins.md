@@ -5,7 +5,7 @@ Plugin | Last Update | DL | Description
 [OfficeViewer] v4 | 2020-09-27| [Link][2] | View Office formats **without installing MS Office**
 [OfficeViewer-Native] v1 | 2019-03-30 | [Link][3] | View Office formats **when you have MS Office/WPS Office installed (Use at your own risk, see \*1 below)**
 [HelixViewer] v1.0.1-beta | 2018-10-24 | [Link][4] | A plugin for viewing 3D models, supports `.stl`, `.obj`, `.3ds`, `.lwo` & `.ply`
-[FontViewer] v1.0.0 | 2018-10-23 | [Link][5] | A plugin for viewing font files, supports `.otf` & `.ttf`
+~~[FontViewer] v1.0.0~~ | 2018-10-23 | ~~[Link][5]~~ | A plugin for viewing font files, supports `.otf` & `.ttf` **:bangbang:Doesn't work with QL 3.7 atm:bangbang:**
 [ShapefileViewer] v1.0.1 | 2019-01-12 | [Link][6] | Preview ESRI `.shp` Shapefiles
 [PostScriptViewer] v1 | 2020-05-10 | [Link][7] | Preview PostScript `.ps` and `.eps` files
 [ApkViewer] v1.3.1 | 2020-06-03 | [Link][8] | Preview Android package `.apk`
