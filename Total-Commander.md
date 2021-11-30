@@ -1,8 +1,14 @@
 # Integrating QuickLook with Total Commander
+
+Thanks to flexible Total Commander settings, three integration options are possible:
+1. [Preview by pressing <kbd>space</kbd>](#view-by-pressing-space-key) (or any other button). For selecting items <kbd>insert</kbd> works instead of <kbd>space</kbd>
+2. [Add QuickLook button to button bar](#Button-in-button-bar)
+3. [Use QuickLook as external viewer by pressing <kbd>ALT</kbd>+<kbd>F3</kbd>](#View-by-pressing-Alt+F3)
+
 ### Video instruction
 ![TotalCmd-QuickLook](https://user-images.githubusercontent.com/44813357/106131942-5a0f8800-6174-11eb-997e-ad6989ab55c6.gif)
 
-## Viewing by press Space key
+## View by pressing Space key
 Steps:
 1. Extracting portable QuickLook-3.6.10.zip from
 https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.zip
@@ -47,7 +53,7 @@ Quick Look (Space key)
 ```
 and in Total Commander button bar context menu - Paste
 
-##  Viewing by press Alt+F3
+## View by pressing Alt+F3
 To add QuickLook as external (alternative) Viewer in Total Commander go to 
 Options - Edit/View and add specify the path to QuickLook and parameter "%1"
 ```
