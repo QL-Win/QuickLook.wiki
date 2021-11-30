@@ -3,7 +3,7 @@
 Thanks to flexible Total Commander settings, three integration options are possible:
 1. [Preview by pressing <kbd>space</kbd>](#view-by-pressing-space-key) (or any other button). For selecting items <kbd>insert</kbd> works instead of <kbd>space</kbd>
 2. [Add QuickLook button to button bar](#Button-in-button-bar)
-3. [Use QuickLook as external viewer by pressing <kbd>ALT</kbd>+<kbd>F3</kbd>](#View-by-pressing-Alt+F3)
+3. [Use QuickLook as external viewer by pressing <kbd>ALT</kbd>+<kbd>F3</kbd>](#view-by-pressing-altf3)
 
 ### Video instruction
 ![TotalCmd-QuickLook](https://user-images.githubusercontent.com/44813357/106131942-5a0f8800-6174-11eb-997e-ad6989ab55c6.gif)
