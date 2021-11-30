@@ -7,16 +7,16 @@
  - Directory Opus
  - [Files](https://www.microsoft.com/store/apps/9NGHP3DX8HDX)
  - [RX Explorer](https://www.microsoft.com/store/productId/9N88QBQKF2RS) (since RX Explorer v4.6.0)
+ - QTTabBar<sup>[1](#f1)</sup>
 
 ### File managers that need a bit of configuration
 
- - QTTabBar<sup>[1](#f1)</sup>
+**Note:** Due to the limitation of Windows Sandbox, these managers need an additional tool to work with the Store version of QuickLook. Click [here](../Develop,-build-and-integrate#from-the-command-line-msi-zip-and-windows-store-versions) for details.
+
  - [fman](https://fman.io/) (Just specify the path to `QuickLook.exe` on first use of <kbd>F3</kbd>)<sup>[2](#f2)</sup>.
  - FreeCommander (setup explained [here](https://github.com/QL-Win/QuickLook/issues/652#issuecomment-630342777))
  - XYplorer<sup>[3](#f3)</sup>
  - Total Commander (The manual can be found [here](../Total-Commander))
-
-*Note:* Due to the limitation of Windows Sandbox, the managers above need an additional tool to work with the Store version of QuickLook. Click [here](../Develop,-build-and-integrate#from-the-command-line-msi-zip-and-windows-store-versions) for details.
 
 ***
 
