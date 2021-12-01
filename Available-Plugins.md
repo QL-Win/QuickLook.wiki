@@ -56,7 +56,10 @@ _If you have developed a new plugin, feel free to add it here._
 2. Ensure QuickLook is currently running, select the file and press <kbd>Spacebar</kbd>.
 3. Click on the `Install` button, then restart QuickLook.
 
+_Note:_ You could also just unzip the .qlplugin file into the QuickLook.Plugin directory inside your install directory.
+
 _Note:_ Upgrading is the same procedure as installing
+
 
 ## How to remove a plugin
 
