@@ -2,7 +2,21 @@
 1. Quit QuickLook if it is running.
 2. Navigate to the [data location](https://github.com/QL-Win/QuickLook/wiki/Differences-Between-Distributions#user-data-location).
 3. Open `QuickLook.config` with a text editor. If this file does not exist then run and quit QuickLook once.
-4. Add your desiered config and save the file.
+    * If the file contains only one line, copy and paste the following to overwrite the content:
+      ```
+      <?xml version="1.0" encoding="utf-8"?>
+      <Settings>
+      </Settings>
+      ```
+4. Add your desired config and save the file.
+    * The final config should look like this (`ShowTrayIcon` and `UseTransparency` are just for example):
+      ```
+      <?xml version="1.0" encoding="utf-8"?>
+      <Settings>
+        <ShowTrayIcon>True</ShowTrayIcon>
+        <UseTransparency>True</UseTransparency>
+      </Settings>
+      ```
 5. Run QuickLook again.
 
 #### Show/hide the tray icon (since v3.6.10)
@@ -18,3 +32,12 @@ Default is `True` (enable transparency).
 
 * To disable transparency, write: `<UseTransparency>False</UseTransparency>`.
 * To enable transparency, write: `<UseTransparency>True</UseTransparency>` or delete the existing line.
+
+#### Enable/disable monitor color profile conversion (since )
+
+Default is `False` (disable color profile conversion).
+
+Open `QuickLook.Plugin.ImageViewer.config` with a text editor.
+
+* To disable conversion, write: `<UseColorProfile>False</UseColorProfile>` or delete the existing line.
+* To enable conversion, write: `<UseColorProfile>True</UseColorProfile>`.
