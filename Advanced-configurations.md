@@ -35,7 +35,7 @@ Default is `True` (enable transparency).
 
 #### Enable/disable monitor color profile conversion (since v3.1.7-6)
 
-Default is `False` (disable color profile conversion).
+Default is `False` (disable color profile conversion). Note that enabling this feature will slow down image previewing, especially on large images.
 
 Open `QuickLook.Plugin.ImageViewer.config` with a text editor.
 
