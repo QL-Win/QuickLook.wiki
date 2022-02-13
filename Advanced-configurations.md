@@ -33,7 +33,7 @@ Default is `True` (enable transparency).
 * To disable transparency, write: `<UseTransparency>False</UseTransparency>`.
 * To enable transparency, write: `<UseTransparency>True</UseTransparency>` or delete the existing line.
 
-#### Enable/disable monitor color profile conversion (since )
+#### Enable/disable monitor color profile conversion (since v3.1.7-6)
 
 Default is `False` (disable color profile conversion).
 
