@@ -4,7 +4,7 @@
 
 * **Microsoft Store package** is for those who do not want to be bothered by manual upgrades. However, this version is being upgraded slower than other two (1 to 3 working days) and **does not preview selected files in the Open- and Save-File Dialogs**.
 
-* **The [nightly builds](https://bit.ly/3CPkB21)** contain the latest features, enhancements and bugfixes. **These builds might not be stable**. It usually takes several weeks before a nightly build is being published to stable channels.
+* **The [nightly builds](https://ci.appveyor.com/project/xupefei/quicklook/build/artifacts)** contain the latest features, enhancements and bugfixes. **These builds might not be stable**. It usually takes several weeks before a nightly build is being published to stable channels.
 
 #### User data location
 
