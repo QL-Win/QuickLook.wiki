@@ -13,7 +13,8 @@ Plugin | Last Update | DL | Description
 [FolderViewer] v1.2 | 2021-01-04 | [Link][10] | Preview content inside folders
 [TorrentViewer] v0.1.0 | 2021-10-19 | [Link][11] | Preview torrent file
 [JupyterNotebookViewer] v1.0 | 2022-05-26 | [Link][12] | Preview `.ipynb` file
-[XMindViewer-Thumbnail] v1.0| 2022-05-29 | [Link][14] | Preview `.xmind` file
+[GraphvizDotViewer] v1.0.0 | 2022-05-29 | [Link][13] | Preview `.dot` file
+[XMindViewer-Thumbnail] v1.0 | 2022-05-29 | [Link][14] | Preview `.xmind` file
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -51,8 +52,11 @@ Plugin | Last Update | DL | Description
 [JupyterNotebookViewer]: https://github.com/zhangkaihua88/QuickLook.Plugin.JupyterNotebookViewer
 [12]: https://github.com/zhangkaihua88/QuickLook.Plugin.JupyterNotebookViewer/releases
 
+[GraphvizDotViewer]: https://github.com/springmaple/QuickLook.Plugin.GraphvizDotViewer
+[13]: https://github.com/springmaple/QuickLook.Plugin.GraphvizDotViewer/releases
+
 [XMindViewer-Thumbnail]: https://github.com/zhangkaihua88/QuickLook.Plugin.XMindViewer-Thumbnail
-[13]: https://github.com/zhangkaihua88/QuickLook.Plugin.XMindViewer-Thumbnail/releases
+[14]: https://github.com/zhangkaihua88/QuickLook.Plugin.XMindViewer-Thumbnail/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
