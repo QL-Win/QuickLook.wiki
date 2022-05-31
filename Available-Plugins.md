@@ -15,6 +15,7 @@ Plugin | Last Update | DL | Description
 [JupyterNotebookViewer] v1.0 | 2022-05-26 | [Link][12] | Preview `.ipynb` file
 [GraphvizDotViewer] v1.0.0 | 2022-05-29 | [Link][13] | Preview `.dot` file
 [XMindViewer-Thumbnail] v1.0 | 2022-05-29 | [Link][14] | Preview `.xmind` file
+[KritaVirwer-MergedImage] v1.0 | 2022-05-31 | [Link][15] | Preview `.kra` file
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -57,6 +58,9 @@ Plugin | Last Update | DL | Description
 
 [XMindViewer-Thumbnail]: https://github.com/zhangkaihua88/QuickLook.Plugin.XMindViewer-Thumbnail
 [14]: https://github.com/zhangkaihua88/QuickLook.Plugin.XMindViewer-Thumbnail/releases
+
+[KritaVirwer-MergedImage]:https://github.com/zhangkaihua88/QuickLook.Plugin.KritaVirwer-MergedImage
+[15]: https://github.com/zhangkaihua88/QuickLook.Plugin.KritaVirwer-MergedImage/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
