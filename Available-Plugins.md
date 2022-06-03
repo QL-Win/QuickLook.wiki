@@ -16,7 +16,7 @@ Plugin | Last Update | DL | Description
 [GraphvizDotViewer] v1.0.0 | 2022-05-29 | [Link][13] | Preview `.dot` file
 [XMindViewer-Thumbnail] v1.0 | 2022-05-29 | [Link][14] | Preview `.xmind` file
 [KritaVirwer-MergedImage] v1.0 | 2022-05-31 | [Link][15] | Preview `.kra` file
-[CorelDrawViewer-Thumbnail] v1.0 | 2022-05-29 | [Link][16] | Preview `.cdr` file
+[CorelDrawViewer-Thumbnail] v1.0 | 2022-06-03 | [Link][16] | Preview `.cdr` file
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
