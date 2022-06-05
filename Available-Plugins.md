@@ -17,6 +17,7 @@ Plugin | Last Update | DL | Description
 [XMindViewer-Thumbnail] v1.0 | 2022-05-29 | [Link][14] | Preview `.xmind` file
 [KritaVirwer-MergedImage] v1.0 | 2022-05-31 | [Link][15] | Preview `.kra` file
 [CorelDrawViewer-Thumbnail] v1.0 | 2022-06-03 | [Link][16] | Preview `.cdr` file
+[DDSViewer] v1.0 | 2022-06-05 | [Link][17] | Preview `.dds` file
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -65,6 +66,9 @@ Plugin | Last Update | DL | Description
 
 [CorelDrawViewer-Thumbnail]:https://github.com/zhangkaihua88/QuickLook.Plugin.CorelDrawViewer-Thumbnail
 [16]: https://github.com/zhangkaihua88/QuickLook.Plugin.CorelDrawViewer-Thumbnail/releases
+
+[DDSViewer]: https://github.com/zhangkaihua88/QuickLook.Plugin.DDSViewer
+[17]: https://github.com/zhangkaihua88/QuickLook.Plugin.DDSViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
