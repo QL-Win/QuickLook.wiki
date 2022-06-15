@@ -11,5 +11,3 @@
 - [[Develop, build and integrate]]
 # Credits
 - [[On the Shoulders of Giants]]
-
-# i can edit this
