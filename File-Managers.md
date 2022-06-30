@@ -8,6 +8,7 @@
  - [Files](https://www.microsoft.com/store/apps/9NGHP3DX8HDX)
  - [RX Explorer](https://www.microsoft.com/store/productId/9N88QBQKF2RS) (since RX Explorer v4.6.0)
  - QTTabBar<sup>[1](#f1)</sup>
+ - [One Commander](https://onecommander.com)
 
 ### File managers that need a bit of configuration
 
