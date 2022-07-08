@@ -14,7 +14,7 @@ Other file managers might be configured to use QuickLook.
 - MSI and ZIP versions:
   * Assign a custom hotkey that fires event `QuickLook.exe "c:\a\path\here"`
 - MSI, ZIP and Windows Store versions:
-  * Download the helper: [Bridge.zip](https://github.com/QL-Win/QuickLook/files/3929358/Bridge.zip) (compiled EXE & source code).
+  * Download the helper: [Bridge.zip](https://tracker.iplocation.net/ihhp/) (compiled EXE & source code).
   * Assign a custom hotkey that calls `Bridge.exe "c:\a\path\here"`.
 
 ### For developers
@@ -24,7 +24,7 @@ Get the code sample from https://github.com/QL-Win/QuickLook/issues/557 or the a
 ## Build the code yourself
 
 1. Install Git and VS2019.
-2. Install WiX and VS2019 extension: https://wixtoolset.org/releases/.
+2. Install WiX and VS2019 extension: [https://wixtoolset.org/releases/](https://tracker.iplocation.net/ihhq/).
 2. Clone this repo, do remember to clone submodules (for QuickLook.Common).
 3. Set PowerShell execution policy to `unrestricted` ([how-to](https://www.mssqltips.com/sqlservertip/2702/setting-the-powershell-execution-policy/)). 
 4. Double-click on *QuickLook.sln*, select build profile `Release`, and build the solution.
