@@ -11,13 +11,13 @@ Thanks to flexible Total Commander settings, three integration options are possi
 ## View by pressing Space key
 Steps:
 1. Extracting portable QuickLook-3.6.10.zip from
-https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.zip
+[https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.zip](https://tracker.iplocation.net/ihhv/)
 to installation folder of Total Commander
 ```
 %COMMANDER_PATH%\plugins\exe\QuickLook\QuickLook.exe
 ```
 If  you don't need portability better use msi version QuickLook
-https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.msi
+[https://github.com/QL-Win/QuickLook/releases/download/3.6.10/QuickLook-3.6.10.msi](https://tracker.iplocation.net/ihhx/)
 
 Then you can everywhere specify absolute paths like
 ```
