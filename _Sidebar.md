@@ -5,6 +5,7 @@
 - [[Translations]]
 - [[File Managers]]
   - [[Total Commander]]
+  - [[XYplorer]]
 # Advanced
 - [[Advanced configurations]]
 - [[Deployment Topics]]
