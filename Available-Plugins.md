@@ -18,6 +18,7 @@ Plugin | Last Update | DL | Description
 [KritaVirwer-MergedImage] v1.0 | 2022-05-31 | [Link][15] | Preview `.kra` file
 [CorelDrawViewer-Thumbnail] v1.0 | 2022-06-03 | [Link][16] | Preview `.cdr` file
 [DDSViewer] v1.0 | 2022-06-05 | [Link][17] | Preview `.dds` file
+[AsepriteViewer] v1.0.1 | 2022-10-16 | [Link][18] | Preview `.ase` and `.aseprite` files
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -69,6 +70,9 @@ Plugin | Last Update | DL | Description
 
 [DDSViewer]: https://github.com/zhangkaihua88/QuickLook.Plugin.DDSViewer
 [17]: https://github.com/zhangkaihua88/QuickLook.Plugin.DDSViewer/releases
+
+[AsepriteViewer]: https://github.com/NotFaceGUI/QuickLook.Plugin.AsepriteViewer
+[18]: https://github.com/NotFaceGUI/QuickLook.Plugin.AsepriteViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
