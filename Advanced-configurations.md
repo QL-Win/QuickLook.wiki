@@ -41,3 +41,12 @@ Open `QuickLook.Plugin.ImageViewer.config` with a text editor.
 
 * To disable conversion, write: `<UseColorProfile>False</UseColorProfile>` or delete the existing line.
 * To enable conversion, write: `<UseColorProfile>True</UseColorProfile>`.
+
+#### Enable/disable dark theme in the Text editor (since v3.7.2)
+
+Default is `False` (do not use the dark theme for the text viewer). Note that enabling this feature will invalid all syntax highlighting themes, i.e., no syntax highlighting is available in the dark theme.
+
+Open `QuickLook.Plugin.TextViewer.config` with a text editor.
+
+* To disable the dark theme, write: `<AllowDarkTheme>False</AllowDarkTheme>` or delete the existing line.
+* To enable the dark theme, write: `<AllowDarkTheme>True</AllowDarkTheme>`.
