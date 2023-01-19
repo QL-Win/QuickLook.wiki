@@ -18,6 +18,7 @@
  - FreeCommander (setup explained [here](https://github.com/QL-Win/QuickLook/issues/652#issuecomment-630342777))
  - Total Commander (setup explained [here](Total-Commander))
  - XYplorer (setup explained [here](XYplorer))
+ - [Tablacus](https://tablacus.github.io/explorer_en.html) (simply install the QuickLook addon)
 
 ***
 
