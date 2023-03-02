@@ -8,7 +8,7 @@ Plugin | Last Update | DL | Description
 ~~[FontViewer] v1.0.0~~ | 2018-10-23 | ~~[Link][5]~~ | A plugin for viewing font files, supports `.otf` & `.ttf` **:bangbang:Doesn't work with QL 3.7 atm:bangbang:**
 [ShapefileViewer] v1.0.1 | 2019-01-12 | [Link][6] | Preview ESRI `.shp` Shapefiles
 [PostScriptViewer] v1 | 2020-05-10 | [Link][7] | Preview PostScript `.ps` and `.eps` files
-[ApkViewer] v1.3.1 | 2020-06-03 | [Link][8] | Preview Android package `.apk`
+[ApkViewer] v1.3.5 | 2023-01-15 | [Link][8] | Preview Android package `.apk`
 [FitsViewer] v1.0 | 2021-04-06 | [Link][9] | Preview astrophotography FITS image (`.fits`, `.fit`)
 [FolderViewer] v1.2 | 2021-01-04 | [Link][10] | Preview content inside folders
 [TorrentViewer] v0.1.0 | 2021-10-19 | [Link][11] | Preview torrent file
