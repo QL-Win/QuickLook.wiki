@@ -11,7 +11,7 @@ Plugin | Last Update | DL | Description
 [ApkViewer] v1.3.5 | 2023-01-15 | [Link][8] | Preview Android package `.apk`
 [FitsViewer] v1.0 | 2021-04-06 | [Link][9] | Preview astrophotography FITS image (`.fits`, `.fit`)
 [FolderViewer] v1.2 | 2021-01-04 | [Link][10] | Preview content inside folders
-[TorrentViewer] v0.1.0 | 2021-10-19 | [Link][11] | Preview torrent file
+[TorrentViewer] v0.2.0 | 2023-04-11 | [Link][11] | Preview torrent file
 [JupyterNotebookViewer] v1.0 | 2022-05-26 | [Link][12] | Preview `.ipynb` file
 [GraphvizDotViewer] v1.0.0 | 2022-05-29 | [Link][13] | Preview `.dot` file
 [XMindViewer-Thumbnail] v1.0 | 2022-05-29 | [Link][14] | Preview `.xmind` file
