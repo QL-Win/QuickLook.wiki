@@ -60,7 +60,7 @@
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
-_If you have developed a new plugin, feel free to add it here.
+_If you have developed a new plugin, feel free to add it here._
 
 ## How to install or upgrade a plugin
 
