@@ -1,62 +1,83 @@
 ## List of plugins
-
-| Plugin                           | Last Update |      DL       | Description                                                                                                    |
-| -------------------------------- | ----------- | :-----------: | -------------------------------------------------------------------------------------------------------------- |
-| [EpubViewer] v1                  | 2018-09-02  |   [Link][1]   | View `.epub` ebooks                                                                                            |
-| [OfficeViewer] v4                | 2020-09-27  |   [Link][2]   | View Office formats **without installing MS Office**                                                           |
-| [OfficeViewer-Native] v1         | 2019-03-30  |   [Link][3]   | View Office formats **when you have MS Office/WPS Office installed (Use at your own risk, see \*1 below)**     |
-| [HelixViewer] v1.0.1-beta        | 2018-10-24  |   [Link][4]   | A plugin for viewing 3D models, supports `.stl`, `.obj`, `.3ds`, `.lwo` & `.ply`                               |
-| ~~[FontViewer] v1.0.0~~          | 2018-10-23  | ~~[Link][5]~~ | A plugin for viewing font files, supports `.otf` & `.ttf` **:bangbang:Doesn't work with QL 3.7 atm:bangbang:** |
-| [ShapefileViewer] v1.0.1         | 2019-01-12  |   [Link][6]   | Preview ESRI `.shp` Shapefiles                                                                                 |
-| [PostScriptViewer] v1            | 2020-05-10  |   [Link][7]   | Preview PostScript `.ps` and `.eps` files                                                                      |
-| [ApkViewer] v1.3.5               | 2023-01-15  |   [Link][8]   | Preview Android package `.apk`                                                                                 |
-| [FitsViewer] v1.0                | 2021-04-06  |   [Link][9]   | Preview astrophotography FITS image (`.fits`, `.fit`)                                                          |
-| [FolderViewer] v1.2              | 2021-01-04  |  [Link][10]   | Preview content inside folders                                                                                 |
-| [TorrentViewer] v0.2.0           | 2023-04-11  |  [Link][11]   | Preview torrent file                                                                                           |
-| [JupyterNotebookViewer] v1.0     | 2022-05-26  |  [Link][12]   | Preview `.ipynb` file                                                                                          |
-| [GraphvizDotViewer] v1.0.0       | 2022-05-29  |  [Link][13]   | Preview `.dot` file                                                                                            |
-| [XMindViewer-Thumbnail] v1.0     | 2022-05-29  |  [Link][14]   | Preview `.xmind` file                                                                                          |
-| [KritaVirwer-MergedImage] v1.0   | 2022-05-31  |  [Link][15]   | Preview `.kra` file                                                                                            |
-| [CorelDrawViewer-Thumbnail] v1.0 | 2022-06-03  |  [Link][16]   | Preview `.cdr` file                                                                                            |
-| [DDSViewer] v1.0                 | 2022-06-05  |  [Link][17]   | Preview `.dds` file                                                                                            |
-| [AsepriteViewer] v1.0.2          | 2022-10-17  |  [Link][18]   | Preview `.ase` and `.aseprite` files                                                                           |
+Plugin | Last Update | DL | Description
+------ | --------- | :----------: | -----------
+[EpubViewer] v1 | 2018-09-02 | [Link][1] | View `.epub` ebooks
+[OfficeViewer] v4 | 2020-09-27| [Link][2] | View Office formats **without installing MS Office**
+[OfficeViewer-Native] v1 | 2019-03-30 | [Link][3] | View Office formats **when you have MS Office/WPS Office installed (Use at your own risk, see \*1 below)**
+[HelixViewer] v1.0.1-beta | 2018-10-24 | [Link][4] | A plugin for viewing 3D models, supports `.stl`, `.obj`, `.3ds`, `.lwo` & `.ply`
+~~[FontViewer] v1.0.0~~ | 2018-10-23 | ~~[Link][5]~~ | A plugin for viewing font files, supports `.otf` & `.ttf` **:bangbang:Doesn't work with QL 3.7 atm:bangbang:**
+[ShapefileViewer] v1.0.1 | 2019-01-12 | [Link][6] | Preview ESRI `.shp` Shapefiles
+[PostScriptViewer] v1 | 2020-05-10 | [Link][7] | Preview PostScript `.ps` and `.eps` files
+[ApkViewer] v1.3.5 | 2023-01-15 | [Link][8] | Preview Android package `.apk`
+[FitsViewer] v1.0 | 2021-04-06 | [Link][9] | Preview astrophotography FITS image (`.fits`, `.fit`)
+[FolderViewer] v1.2 | 2021-01-04 | [Link][10] | Preview content inside folders
+[TorrentViewer] v0.2.0 | 2023-04-11 | [Link][11] | Preview torrent file
+[JupyterNotebookViewer] v1.0 | 2022-05-26 | [Link][12] | Preview `.ipynb` file
+[GraphvizDotViewer] v1.0.0 | 2022-05-29 | [Link][13] | Preview `.dot` file
+[XMindViewer-Thumbnail] v1.0 | 2022-05-29 | [Link][14] | Preview `.xmind` file
+[KritaVirwer-MergedImage] v1.0 | 2022-05-31 | [Link][15] | Preview `.kra` file
+[CorelDrawViewer-Thumbnail] v1.0 | 2022-06-03 | [Link][16] | Preview `.cdr` file
+[DDSViewer] v1.0 | 2022-06-05 | [Link][17] | Preview `.dds` file
+[AsepriteViewer] v1.0.2 | 2022-10-17 | [Link][18] | Preview `.ase` and `.aseprite` files
+[WebViewPlus] v1.3.2 | 2023-10-09 | [Link][19] | Preview various file types using WebView2 engine. Details [here][20]. *Note: Slighlty higher resource usage*
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
+
 [OfficeViewer]: https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer
 [2]: https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer/releases
+
 [OfficeViewer-Native]: https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer-Native
 [3]: https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer-Native/releases
+
 [HelixViewer]: https://github.com/jeremyhart/QuickLook.Plugin.HelixViewer
 [4]: https://github.com/jeremyhart/QuickLook.Plugin.HelixViewer/releases
+
 [FontViewer]: https://github.com/jeremyhart/QuickLook.Plugin.FontViewer
 [5]: https://github.com/jeremyhart/QuickLook.Plugin.FontViewer/releases
+
 [ShapefileViewer]: https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer
 [6]: https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer/releases
+
 [PostScriptViewer]: https://github.com/QL-Win/QuickLook.Plugin.PostScriptViewer
 [7]: https://github.com/QL-Win/QuickLook.Plugin.PostScriptViewer/releases
+
 [ApkViewer]: https://github.com/canheo136/QuickLook.Plugin.ApkViewer
 [8]: https://github.com/canheo136/QuickLook.Plugin.ApkViewer/releases
+
 [FitsViewer]: https://github.com/siyu6974/QuickLook.Plugin.FitsViewer
 [9]: https://github.com/siyu6974/QuickLook.Plugin.FitsViewer/releases
+
 [FolderViewer]: https://github.com/adyanth/QuickLook.Plugin.FolderViewer
 [10]: https://github.com/adyanth/QuickLook.Plugin.FolderViewer/releases
+
 [TorrentViewer]: https://github.com/Cologler/QuickLook.Plugin.TorrentViewer
 [11]: https://github.com/Cologler/QuickLook.Plugin.TorrentViewer/releases
+
 [JupyterNotebookViewer]: https://github.com/zhangkaihua88/QuickLook.Plugin.JupyterNotebookViewer
 [12]: https://github.com/zhangkaihua88/QuickLook.Plugin.JupyterNotebookViewer/releases
+
 [GraphvizDotViewer]: https://github.com/springmaple/QuickLook.Plugin.GraphvizDotViewer
 [13]: https://github.com/springmaple/QuickLook.Plugin.GraphvizDotViewer/releases
+
 [XMindViewer-Thumbnail]: https://github.com/zhangkaihua88/QuickLook.Plugin.XMindViewer-Thumbnail
 [14]: https://github.com/zhangkaihua88/QuickLook.Plugin.XMindViewer-Thumbnail/releases
+
 [KritaVirwer-MergedImage]: https://github.com/zhangkaihua88/QuickLook.Plugin.KritaVirwer-MergedImage
 [15]: https://github.com/zhangkaihua88/QuickLook.Plugin.KritaVirwer-MergedImage/releases
+
 [CorelDrawViewer-Thumbnail]: https://github.com/zhangkaihua88/QuickLook.Plugin.CorelDrawViewer-Thumbnail
 [16]: https://github.com/zhangkaihua88/QuickLook.Plugin.CorelDrawViewer-Thumbnail/releases
+
 [DDSViewer]: https://github.com/zhangkaihua88/QuickLook.Plugin.DDSViewer
 [17]: https://github.com/zhangkaihua88/QuickLook.Plugin.DDSViewer/releases
+
 [AsepriteViewer]: https://github.com/NotFaceGUI/QuickLook.Plugin.AsepriteViewer
 [18]: https://github.com/NotFaceGUI/QuickLook.Plugin.AsepriteViewer/releases
+
+[WebViewPlus]: https://github.com/mooflu/QuickLook.Plugin.WebViewPlus
+[19]: https://github.com/mooflu/QuickLook.Plugin.WebViewPlus/releases
+[20]: https://github.com/mooflu/WebViewPlus
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
@@ -68,10 +89,10 @@ _If you have developed a new plugin, feel free to add it here._
 2. Ensure QuickLook is currently running, select the file and press <kbd>Spacebar</kbd>.
 3. Click on the `Install` button, then restart QuickLook.
 
-_Note:_
+_Notes:_
+1. You could also just unzip the .qlplugin file into the QuickLook.Plugin directory inside your install directory.
+2. Ugrading is the same procedure as installing
 
-1. You could also just unzip the `.qlplugin` file into the `QuickLook.Plugin` directory inside your install directory.
-2. Upgrading is the same procedure as installing
 
 ## How to remove a plugin
 
