@@ -20,7 +20,7 @@ Plugin | Last Update | DL | Description
 [DDSViewer] v1.0 | 2022-06-05 | [Link][17] | Preview `.dds` file
 [AsepriteViewer] v1.0.2 | 2022-10-17 | [Link][18] | Preview `.ase` and `.aseprite` files
 [WebViewPlus] v1.3.2 | 2023-10-09 | [Link][19] | Preview various file types using WebView2 engine. Details [here][20]. *Note: Slighlty higher resource usage*
-[PlantUMLViewer] v1.0.0 | 2024-06-04 | [Link][21] | Preview PlantUML file formats, like `.pu`, `.puml`, `plantuml`, `wsd` and `iuml`
+[PlantUMLViewer] v1.0.0 | 2024-06-04 | [Link][21] | Preview PlantUML file formats, like `.pu`, `.puml`, `.plantuml`, `.wsd` and `.iuml`
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
