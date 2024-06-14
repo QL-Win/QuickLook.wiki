@@ -84,7 +84,7 @@ Plugin | Last Update | DL | Description
 [PlantUMLViewer]: https://github.com/emako/QuickLook.Plugin.PlantUMLViewer
 [21]: https://github.com/emako/QuickLook.Plugin.PlantUMLViewer/releases
 
-[PlantUMLViewer]: https://github.com/emako/QuickLook.Plugin.TorrentViewer
+[TorrentViewer]: https://github.com/emako/QuickLook.Plugin.TorrentViewer
 [22]: https://github.com/emako/QuickLook.Plugin.TorrentViewer
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
