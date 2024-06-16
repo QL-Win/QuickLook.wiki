@@ -99,7 +99,7 @@ _If you have developed a new plugin, feel free to add it here._
 
 _Notes:_
 1. You could also just unzip the .qlplugin file into the QuickLook.Plugin directory inside your install directory.
-2. Ugrading is the same procedure as installing
+2. Upgrading is the same procedure as installing
 
 
 ## How to remove a plugin
