@@ -21,7 +21,7 @@ Plugin | Last Update | DL | Description
 [AsepriteViewer] v1.0.2 | 2022-10-17 | [Link][18] | Preview `.ase` and `.aseprite` files
 [WebViewPlus] v1.3.2 | 2023-10-09 | [Link][19] | Preview various file types using WebView2 engine. Details [here][20]. *Note: Slighlty higher resource usage*
 [PlantUMLViewer] v1.0.0 | 2024-06-04 | [Link][21] | Preview PlantUML file formats, like `.pu`, `.puml`, `.plantuml`, `.wsd` and `.iuml`
-[TorrentViewer][TorrentViewer (yet another version)] v1.0.2 | 2024-06-16 | [Link][22] | Preview `.torrent` file
+[TorrentViewer][TorrentViewer (yet another version)] v1.0.3 | 2024-06-21 | [Link][22] | Preview `.torrent` file
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
