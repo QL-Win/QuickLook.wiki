@@ -92,7 +92,7 @@ Plugin | Last Update | DL | Description
 [XMindThumbnailViewer]: https://github.com/emako/QuickLook.Plugin.XMindThumbnailViewer
 [23]: https://github.com/emako/QuickLook.Plugin.XMindThumbnailViewer/releases
 
-[XMindThumbnailViewer]: https://github.com/emako/QuickLook.Plugin.DrawIOViewer
+[DrawIOViewer]: https://github.com/emako/QuickLook.Plugin.DrawIOViewer
 [24]: https://github.com/emako/QuickLook.Plugin.DrawIOViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
