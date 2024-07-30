@@ -20,9 +20,10 @@ Plugin | Last Update | DL | Description
 [DDSViewer] v1.0 | 2022-06-05 | [Link][17] | Preview `.dds` file
 [AsepriteViewer] v1.0.2 | 2022-10-17 | [Link][18] | Preview `.ase` and `.aseprite` files
 [WebViewPlus] v1.3.2 | 2023-10-09 | [Link][19] | Preview various file types using WebView2 engine. Details [here][20]. *Note: Slighlty higher resource usage*
-[PlantUMLViewer] v1.0.2 | 2024-07-02 | [Link][21] | Preview PlantUML file formats, like `.pu`, `.puml`, `.plantuml`, `.wsd` and `.iuml`
+[PlantUMLViewer] v1.0.5 | 2024-07-30 | [Link][21] | Preview PlantUML file formats, like `.pu`, `.puml`, `.plantuml`, `.wsd` and `.iuml`, and support dark mode
 [TorrentViewer][TorrentViewer (yet another version)] v1.0.3 | 2024-06-21 | [Link][22] | Preview `.torrent` file
 [XMindThumbnailViewer] v1.0.0 | 2024-07-13 | [Link][23] | Preview `.xmind` file, and support dark mode
+[DrawIOViewer] v1.0.0 | 2024-07-30 | [Link][24] | Preview `.drawio` file, and support dark mode
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -90,6 +91,9 @@ Plugin | Last Update | DL | Description
 
 [XMindThumbnailViewer]: https://github.com/emako/QuickLook.Plugin.XMindThumbnailViewer
 [23]: https://github.com/emako/QuickLook.Plugin.XMindThumbnailViewer/releases
+
+[XMindThumbnailViewer]: https://github.com/emako/QuickLook.Plugin.DrawIOViewer
+[24]: https://github.com/emako/QuickLook.Plugin.DrawIOViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
