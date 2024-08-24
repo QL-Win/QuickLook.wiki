@@ -9,7 +9,7 @@ Plugin | Last Update | DL | Description
 [ShapefileViewer] v1.0.1 | 2019-01-12 | [Link][6] | Preview ESRI `.shp` Shapefiles
 [PostScriptViewer] v1 | 2020-05-10 | [Link][7] | Preview PostScript `.ps` and `.eps` files
 [ApkViewer] v1.3.5 | 2023-01-15 | [Link][8] | Preview Android package `.apk`
-[FitsViewer] v1.0 | 2021-04-06 | [Link][9] | Preview astrophotography FITS image (`.fits`, `.fit`)
+[FitsViewer] v1.0 | 2024-01-12 | [Link][9] | Preview astrophotography FITS image (`.fits`, `.fit`)
 [FolderViewer] v1.2 | 2021-01-04 | [Link][10] | Preview content inside folders
 [TorrentViewer] v0.2.0 | 2023-04-11 | [Link][11] | Preview torrent file
 [JupyterNotebookViewer] v1.0 | 2022-05-26 | [Link][12] | Preview `.ipynb` file
