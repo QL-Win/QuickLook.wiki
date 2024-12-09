@@ -26,6 +26,7 @@ Plugin | Last Update | DL | Description
 [DrawIOViewer] v1.0.0 | 2024-07-30 | [Link][24] | Preview `.drawio` file, and support dark mode
 [MarkmapViewer] v1.0.0 | 2024-08-09 | [Link][25] | Preview markmap file formats, like `.markmap`, `.mm`, `.mm.md`, `.mm.rmd`, `.mm.markdown`, and support dark mode
 [FigmaThumbnailViewer] v1.0.0 | 2024-09-24 | [Link][26] | Preview figma file formats, like `.fig` and support dark mode
+[TrialOfficeViewer] v5 trial | 2024-12-09 | [Link][27] | Trial to view Office formats **without installing MS Office**
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -102,6 +103,9 @@ Plugin | Last Update | DL | Description
 
 [FigmaThumbnailViewer]: https://github.com/emako/QuickLook.Plugin.FigmaThumbnailViewer
 [26]: https://github.com/emako/QuickLook.Plugin.FigmaThumbnailViewer/releases
+
+[TrialOfficeViewer]: https://github.com/emako/QuickLook.Plugin.OfficeViewer
+[27]: https://github.com/emako/QuickLook.Plugin.OfficeViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
