@@ -23,3 +23,4 @@ QuickLook is standing on shoulders of several open-source libraries, named
  - [WiX](http://wixtoolset.org/): the most powerful set of tools available to create your Windows installation experience
  - [WpfWebBrowserWrapper](https://www.codeproject.com/Articles/555302/A-better-WPF-Browser-Control-IE-Wrapper): a better WPF-Browser-Control (IE-Wrapper)
  - [BytecodeApi.PEParser](https://github.com/bytecode77/bytecode-api/tree/master/BytecodeApi.PEParser): BytecodeApi.PEParser is a Library for PE file parsing
+ - [CsIcnsReader](https://github.com/BrokenEvent/CsIcnsReader): C# implementation of reader of the .ICNS file format, which is OS X icon format (used as replacement of the Windows .ICO)
