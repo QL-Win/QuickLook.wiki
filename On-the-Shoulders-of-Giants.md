@@ -22,4 +22,4 @@ QuickLook is standing on shoulders of several open-source libraries, named
  - [UTF-unknown](https://github.com/CharsetDetector/UTF-unknown): charset detector build in C# - .NET standard 1.0 & .NET 4+
  - [WiX](http://wixtoolset.org/): the most powerful set of tools available to create your Windows installation experience
  - [WpfWebBrowserWrapper](https://www.codeproject.com/Articles/555302/A-better-WPF-Browser-Control-IE-Wrapper): a better WPF-Browser-Control (IE-Wrapper)
- 
+ - [BytecodeApi.PEParser](https://github.com/bytecode77/bytecode-api/tree/master/BytecodeApi.PEParser): BytecodeApi.PEParser is a Library for PE file parsing
