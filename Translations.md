@@ -1,4 +1,4 @@
-If you would like to translate QuickLook to your language, feel free to modify [these files](https://github.com/xupefei/QuickLook/search?utf8=%E2%9C%93&q=filename%3ATranslations.config) and then send me a pull request.
+If you would like to translate QuickLook to your language, feel free to modify [these files](https://github.com/search?q=repo%3AQL-Win%2FQuickLook+path%3A**%2FTranslations.config&type=code) and then send me a pull request.
 
 When adding strings in your language, please try to make the language name as simple as possible: if you are adding German translation, you may want to specify `de` instead of `de-DE`, which enables other German-speaking regions find and use the translation.
 
