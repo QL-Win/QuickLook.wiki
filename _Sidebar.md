@@ -10,5 +10,7 @@
 - [[Advanced configurations]]
 - [[Deployment Topics]]
 - [[Develop, build and integrate]]
+# FAQs
+- [[Frequently problems]]
 # Credits
 - [[On the Shoulders of Giants]]
