@@ -42,12 +42,12 @@ Open `QuickLook.Plugin.ImageViewer.config` with a text editor.
 * To disable conversion, write: `<UseColorProfile>False</UseColorProfile>` or delete the existing line.
 * To enable conversion, write: `<UseColorProfile>True</UseColorProfile>`.
 
-#### Enable/disable mordern messagebox (since v3.8.0)
+#### Enable/disable modern messagebox (since v3.8.0)
 
-Default is `True` (enable mordern messagebox).
+Default is `True` (enable modern messagebox).
 
-* To disable the mordern messagebox, write: `<ModernMessageBox>False</ModernMessageBox>`.
-* To enable the mordern messagebox, write: `<ModernMessageBox>True</ModernMessageBox>` or delete the existing line.
+* To disable the modern messagebox, write: `<ModernMessageBox>False</ModernMessageBox>`.
+* To enable the modern messagebox, write: `<ModernMessageBox>True</ModernMessageBox>` or delete the existing line.
 
 #### Enable/disable dark theme in the Text editor (since v3.7.3)
 
