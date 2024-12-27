@@ -24,7 +24,7 @@ Plugin | Last Update | DL | Description
 [TorrentViewer][TorrentViewer (yet another version)] v1.0.3 | 2024-06-21 | [Link][22] | Preview `.torrent` file
 [XMindThumbnailViewer] v1.0.0 | 2024-07-13 | [Link][23] | Preview `.xmind` file, and support dark mode
 [DrawIOViewer] v1.0.0 | 2024-07-30 | [Link][24] | Preview `.drawio` file, and support dark mode
-[MarkmapViewer] v1.0.0 | 2024-08-09 | [Link][25] | Preview markmap file formats, like `.markmap`, `.mm`, `.mm.md`, `.mm.rmd`, `.mm.markdown`, and support dark mode
+[MarkmapViewer] v1.0.1 | 2024-12-17 | [Link][25] | Preview markmap file formats, like `.markmap`, `.mm`, `.mm.md`, `.mm.rmd`, `.mm.markdown`, and support dark mode
 [FigmaThumbnailViewer] v1.0.0 | 2024-09-24 | [Link][26] | Preview figma file formats, like `.fig` and support dark mode
 [TrialOfficeViewer] v5 trial | 2024-12-09 | [Link][27] | Trial to view Office formats **without installing MS Office**
 
