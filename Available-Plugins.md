@@ -21,7 +21,7 @@ Plugin | Last Update | DL | Description
 [AsepriteViewer] v1.0.2 | 2022-10-17 | [Link][18] | Preview `.ase` and `.aseprite` files
 ~~[WebViewPlus] v1.5.2~~ | 2024-8-21 | ~~[Link][19]~~ | Preview various file types using WebView2 engine. Details [here][20]. *Note: Slighlty higher resource usage* **:bangbang:Doesn't work with QL 3.7 atm:bangbang:**
 [PlantUMLViewer] v1.1.0 | 2024-09-26 | [Link][21] | Preview PlantUML file formats, like `.pu`, `.puml`, `.plantuml`, `.wsd` and `.iuml`, and support dark mode
-[TorrentViewer][TorrentViewer (yet another version)] v1.0.3 | 2024-06-21 | [Link][22] | Preview `.torrent` file
+[TorrentViewer][TorrentViewer (yet another version)] v1.0.4 | 2024-12-11 | [Link][22] | Preview `.torrent` file
 [XMindThumbnailViewer] v1.0.0 | 2024-07-13 | [Link][23] | Preview `.xmind` file, and support dark mode
 [DrawIOViewer] v1.0.0 | 2024-07-30 | [Link][24] | Preview `.drawio` file, and support dark mode
 [MarkmapViewer] v1.0.1 | 2024-12-17 | [Link][25] | Preview markmap file formats, like `.markmap`, `.mm`, `.mm.md`, `.mm.rmd`, `.mm.markdown`, and support dark mode
