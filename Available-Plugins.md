@@ -27,6 +27,7 @@ Plugin | Last Update | DL | Description
 [MarkmapViewer] v1.0.1 | 2024-12-17 | [Link][25] | Preview markmap file formats, like `.markmap`, `.mm`, `.mm.md`, `.mm.rmd`, `.mm.markdown`, and support dark mode
 [FigmaThumbnailViewer] v1.0.0 | 2024-09-24 | [Link][26] | Preview figma file formats, like `.fig` and support dark mode
 [TrialOfficeViewer] v5 trial | 2024-12-09 | [Link][27] | Trial to view Office formats **without installing MS Office**
+[LottieFilesViewer] v1 | 2024-12-29 | [Link][28] | Preview LottieFiles file formats, like `.lottie`, `.json` and `.lottie.json`.
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -106,6 +107,9 @@ Plugin | Last Update | DL | Description
 
 [TrialOfficeViewer]: https://github.com/emako/QuickLook.Plugin.OfficeViewer
 [27]: https://github.com/emako/QuickLook.Plugin.OfficeViewer/releases
+
+[LottieFilesViewer]: https://github.com/emako/QuickLook.Plugin.LottieFilesViewer
+[28]: https://github.com/emako/QuickLook.Plugin.LottieFilesViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
