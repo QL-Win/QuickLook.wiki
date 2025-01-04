@@ -28,6 +28,7 @@ Plugin | Last Update | DL | Description
 [FigmaThumbnailViewer] v1.0.0 | 2024-09-24 | [Link][26] | Preview figma file formats, like `.fig` and support dark mode
 [TrialOfficeViewer] v5 trial | 2024-12-09 | [Link][27] | Trial to view Office formats **without installing MS Office**
 [LottieFilesViewer] v1 | 2024-12-29 | [Link][28] | Preview LottieFiles file formats, like `.lottie`, `.json` and `.lottie.json`.
+[SumatraPDFReader] v1 | 2025-01-05 | [Link][29] | Preview multi-format (EPUB, MOBI, CBZ, CBR, FB2, CHM, XPS, DjVu) from [SumatraPDF](https://github.com/sumatrapdfreader/sumatrapdf). But SumatraPDF Reader is not a replacement of PDF Viewer for QuickLook.
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -110,6 +111,9 @@ Plugin | Last Update | DL | Description
 
 [LottieFilesViewer]: https://github.com/emako/QuickLook.Plugin.LottieFilesViewer
 [28]: https://github.com/emako/QuickLook.Plugin.LottieFilesViewer/releases
+
+[SumatraPDFReader]: https://github.com/emako/QuickLook.Plugin.SumatraPDFReader
+[29]: https://github.com/emako/QuickLook.Plugin.SumatraPDFReader/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
