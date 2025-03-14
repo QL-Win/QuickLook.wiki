@@ -19,7 +19,7 @@ Plugin | Last Update | DL | Description
 [CorelDrawViewer-Thumbnail] v1.0 | 2022-06-03 | [Link][16] | Preview `.cdr` file
 [DDSViewer] v1.0 | 2022-06-05 | [Link][17] | Preview `.dds` file
 [AsepriteViewer] v1.0.2 | 2022-10-17 | [Link][18] | Preview `.ase` and `.aseprite` files
-~~[WebViewPlus] v1.5.2~~ | 2024-8-21 | ~~[Link][19]~~ | Preview various file types using WebView2 engine. Details [here][20]. *Note: Slighlty higher resource usage* **:bangbang:Doesn't work with QL 3.7 atm:bangbang:**
+[WebViewPlus] v1.6.1 | 2025-2-19 | [Link][19] | Preview various file types using WebView2 engine. Details [here][20]. *Note: Slighlty higher resource usage*
 [PlantUMLViewer] v1.1.0 | 2024-09-26 | [Link][21] | Preview PlantUML file formats, like `.pu`, `.puml`, `.plantuml`, `.wsd` and `.iuml`, and support dark mode
 [TorrentViewer][TorrentViewer (yet another version)] v1.0.4 | 2024-12-11 | [Link][22] | Preview `.torrent` file
 [XMindThumbnailViewer] v1.0.0 | 2024-07-13 | [Link][23] | Preview `.xmind` file, and support dark mode
