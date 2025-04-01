@@ -6,6 +6,7 @@
 - [[File Managers]]
   - [[Total Commander]]
   - [[XYplorer]]
+  - [[Double Commander]]
 # Advanced
 - [[Advanced configurations]]
 - [[Deployment Topics]]
