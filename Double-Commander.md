@@ -16,7 +16,7 @@ Ensure Double Commander and QuickLook are installed (e.g., `D:\Utility\QuickLook
      - Tooltip: "QuickLook"  
      - Command: `D:\Utility\QuickLook\QuickLook.exe`  
      - Start Path: `D:\Utility\QuickLook\`  
-     - Parameters: `%ps` (click the "%" button to specify; ensure case sensitivity if typing manually)  
+     - Parameters: `%p` (click the "%" button to specify; ensure case sensitivity if typing manually)  
      - Hotkey: Space (click "Edit Hotkey" > "Shortcut", press Space, then click "OK")  
 3. Click "OK" to save.  
    - Press Space in Double Commander to invoke QuickLook for file previews.
@@ -27,7 +27,7 @@ Ensure Double Commander and QuickLook are installed (e.g., `D:\Utility\QuickLook
 1. Open Double Commander: Menu > Configuration > Options > Tools > Viewer Interface.  
 2. Check "Use External Program".  
 3. Set "Program Execution Path" to `D:\Utility\QuickLook\QuickLook.exe`.  
-4. Set "Other Parameters" to `%ps` (ensure case sensitivity if typing manually).  
+4. Set "Other Parameters" to `%p` (ensure case sensitivity if typing manually).  
 5. (Optional) Change the shortcut for "cm_View" to Space:  
    - Menu > Configuration > Options > Keys > Shortcuts Interface  
    - This step is optional; you can keep the default F3 to avoid conflicts with Method 1.  
