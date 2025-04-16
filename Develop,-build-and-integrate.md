@@ -23,10 +23,28 @@ Get the code sample from https://github.com/QL-Win/QuickLook/issues/557 or the a
 
 ## Build the code yourself
 
-1. Install Git and VS2019.
-2. Install WiX and VS2019 extension: https://wixtoolset.org/releases/.
+1. Install Git, VS2022 and [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/).
+2. Install WiX and VS2022 extension: https://wixtoolset.org/releases/.
 2. Clone this repo, do remember to clone submodules (for QuickLook.Common).
 3. Set PowerShell execution policy to `unrestricted` ([how-to](https://www.mssqltips.com/sqlservertip/2702/setting-the-powershell-execution-policy/)). 
 4. Double-click on *QuickLook.sln*, select build profile `Release`, and build the solution.
 5. Find a MSI packages under `Build/`.
 6. If you want a ZIP package, run the script at `Scripts/pack-zip.ps1`.
+
+### How to use the latest winmd?
+
+Example:
+
+```xml
+<ItemGroup>
+    <Reference Include="windows">
+        <HintPath>$(SystemRoot)\..\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0\Facade\windows.winmd</HintPath>
+    </Reference>
+    <Reference Include="Windows.Foundation.FoundationContract">
+        <HintPath>$(SystemRoot)\..\Program Files (x86)\Windows Kits\10\References\10.0.26100.0\Windows.Foundation.FoundationContract\4.0.0.0\Windows.Foundation.FoundationContract.winmd</HintPath>
+    </Reference>
+    <Reference Include="Windows.Foundation.UniversalApiContract">
+        <HintPath>$(SystemRoot)\..\Program Files (x86)\Windows Kits\10\References\10.0.26100.0\Windows.Foundation.UniversalApiContract\19.0.0.0\Windows.Foundation.UniversalApiContract.winmd</HintPath>
+    </Reference>
+</ItemGroup>
+```
