@@ -1,3 +1,5 @@
+# What's NEW!
+- [[Changelog]]
 # General
 - [[Differences Between Distributions]]
 - [[Supported File Types]]
