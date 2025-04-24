@@ -2,7 +2,7 @@
 
 * **The `.zip` package** is for those who want a clean and simple experience. However, one needs to [unlock the `.zip` file manually](https://github.com/QL-Win/QuickLook/issues/1#issuecomment-298511170) before extraction, otherwise QuickLook will crash.
 
-* **The `.exe` installer** is new installer you can install to %programfiles%, since 4.0.0.
+* **The `.exe` installer** is new installer you can install to %programfiles% but requires administrator privileges, since 4.0.0.
 
 * **Microsoft Store package** is for those who do not want to be bothered by manual upgrades. However, this version is being upgraded slower than other two (1 to 3 working days) and **does not preview selected files in the Open- and Save-File Dialogs**.
 
