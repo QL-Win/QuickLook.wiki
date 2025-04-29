@@ -50,7 +50,5 @@ Example:
 ```
 ### How to build a exe type installer?
 
-We use the MicaSetup to build a exe type installer and the config file is [micasetup.json](https://github.com/QL-Win/QuickLook/blob/master/Build/micasetup.json).
-
-https://github.com/lemutec/MicaSetup
+We use the [MicaSetup](https://github.com/lemutec/MicaSetup) to build a exe type installer. The config file is [micasetup.json](https://github.com/QL-Win/QuickLook/blob/master/Build/micasetup.json) and the build script is [micasetup.cmd](https://github.com/QL-Win/QuickLook/blob/master/Build/micasetup.cmd).
 
