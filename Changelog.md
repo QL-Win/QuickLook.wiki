@@ -1,92 +1,68 @@
-4.0.0
+## 4.0.0
 
-[Common]
+### [Common]
 
-- Update the translations
+- Update translations
+- Update dependent packages
+- Add support for Multi Commander
+- Add support for both Everything v1.4 and v1.5(a)
+- Add "Open Data Folder" and dark mode support to tray menu
+- Add "Restart QuickLook" option to tray menu [#1448](https://github.com/QL-Win/QuickLook/issues/1448)
+- Implement modern message box UI
+- Replace icons with Segoe Fluent Icons
+- Detect and auto-fix Windows blocking issues [#1495](https://github.com/QL-Win/QuickLook/issues/1495)
+- Adjust tray menu position
+- Use MicaSetup to create EXE installer
+- Fix plugin installer description length limit
+- Prevent crash when WMI fails [#1379](https://github.com/QL-Win/QuickLook/issues/1379)
+- Show toast when "Prevent Closing" cannot be cancelled [#1368](https://github.com/QL-Win/QuickLook/issues/1368)
 
-- Update the relying packages
+### [ImageViewer]
 
-- Added Multi Commander support
+- Add support for multi-layer GIMP .xcf files [#1224](https://github.com/QL-Win/QuickLook/issues/1224)
+- Fix .xcf file extension check [#1229](https://github.com/QL-Win/QuickLook/issues/1229)
+- Fix HEIC preview rendering [#1470](https://github.com/QL-Win/QuickLook/issues/1470)
+- Add support for .qoi, .icns, .dds, .svgz, .psb, .cur, and .ani formats
+- Improve animated WebP support (x64 only) [#1024](https://github.com/QL-Win/QuickLook/issues/1024) [#1324](https://github.com/QL-Win/QuickLook/issues/1324)
+- Improve GIF decoding performance [#993](https://github.com/QL-Win/QuickLook/issues/993)
+- Add copy button to image viewer [#1399](https://github.com/QL-Win/QuickLook/issues/1399)
+- Fix SVG rendering error [#1430](https://github.com/QL-Win/QuickLook/issues/1430)
 
-- Supports both Everything v1.4 and v1.5(a)
+### [TextViewer]
 
-- Adds "Open Data Folder" option and dark mode support to tray menu
+- Add double-encoding detection [#471](https://github.com/QL-Win/QuickLook/issues/471) [#600](https://github.com/QL-Win/QuickLook/issues/600) ...
+- Improve dark mode rendering
+- Catch exceptions from XSHD loader
+- Add syntax highlighting for shell scripts [#668](https://github.com/QL-Win/QuickLook/issues/668)
+- Add dark mode support for C# syntax highlighting
 
-- Add the tray menu to restart QuickLook [#1448](https://github.com/QL-Win/QuickLook/issues/1448)
+### [ArchiveViewer]
 
-- Implement modern message box
+- Improve support for comic archive formats [#1276](https://github.com/QL-Win/QuickLook/issues/1276)
+- Redesign file list with Fluent UI
 
-- Use Segoe Fluent Icons
+### [CsvViewer]
 
-- Implement Windows block detection and automatic fix [#1495](https://github.com/QL-Win/QuickLook/issues/1495)
+- Change default background color to blue
+- Fix issue with non-UTF8 CSV encoding
 
-- Readjust the position of TrayIcon ContextMenu
+### [MarkdownViewer]
 
-- Use MicaSetup to create .exe-type installer
+- Improve rendering and stability
 
-- Fix plugin installer description length
+### [PDFViewer]
 
-- Prevent QL from crashing when WMI error [#1379](https://github.com/QL-Win/QuickLook/issues/1379)
+- Add support for password-protected PDFs [#155](https://github.com/QL-Win/QuickLook/issues/155)
+- Enable auto-resizing of the viewer window
 
-- Toast to show can't cancel "Prevent Closing" [#1368](https://github.com/QL-Win/QuickLook/issues/1368)
+### [VideoViewer]
 
-  
+- Fix audio cover parsing error for multiple embedded images
+- Add lyric (.lrc) support for audio files [#1506](https://github.com/QL-Win/QuickLook/issues/1506)
+- Add support for .mid audio format [#931](https://github.com/QL-Win/QuickLook/issues/931)
+- Fix time label overflow in long videos
 
-[ImageViewer]
+### [PEViewer & FontViewer]
 
-- Handle multi-layer gimp xcf files [#1224](https://github.com/QL-Win/QuickLook/issues/1224)
-- Fix gimp xcf file extension check [#1229](https://github.com/QL-Win/QuickLook/issues/1229)
-- Fix preview HEIC [#1470](https://github.com/QL-Win/QuickLook/issues/1470)
-- Support .qoi image [#1432](https://github.com/QL-Win/QuickLook/issues/1432)
-- Add a copy button to the image viewer [#1399](https://github.com/QL-Win/QuickLook/issues/1399)
-- Support .icns image [#1480](https://github.com/QL-Win/QuickLook/issues/1480)
-
-- Support .dds image
-- Improve GIF efficiency [#993](https://github.com/QL-Win/QuickLook/issues/993)
-- Support .svgz image
-- Support Animated WebP [#1024](https://github.com/QL-Win/QuickLook/issues/1024) [#1324](https://github.com/QL-Win/QuickLook/issues/1324) (Limitations: Only supports x64 systems)
-- Support .psb image [#768](https://github.com/QL-Win/QuickLook/issues/768)
-- Support .cur and .ani cursor images
-- Fix svg rendering error [#1430](https://github.com/QL-Win/QuickLook/issues/1430)
-
-[TextViewer]
-
-- Double encoding detection [#471](https://github.com/QL-Win/QuickLook/issues/471) [#600](https://github.com/QL-Win/QuickLook/issues/600) [#769](https://github.com/QL-Win/QuickLook/issues/769) [#954](https://github.com/QL-Win/QuickLook/issues/954)
-- Improve dark mode text preview
-- Catch exception from xshd loader
-- Support Shell Script highligting [#668](https://github.com/QL-Win/QuickLook/issues/668)
-- Support dark mode C# Highlighting
-
-[ArchiveViewer]
-
-- Update for commic archive file types. ([#1276](https://github.com/QL-Win/QuickLook/issues/1276))
-
-- Use fluent UI for ArchiveFileListView
-
-[CsvViewer]
-
-- Change background from green to blue
-- Fix CSV viewer not support formats other than UTF8
-
-[MarkdownViewer]
-
-- Improved MarkdownViewer
-
-[PDFViewer]
-
-- Support password-protected PDF [#155](https://github.com/QL-Win/QuickLook/issues/155) [#765](https://github.com/QL-Win/QuickLook/issues/765)
-- Auto resize PDF viewer window
-
-[VideoViewer]
-
-- Fix error on audio with multiple covers
-- Audio player support lyric (.lrc) [#1506](https://github.com/QL-Win/QuickLook/issues/1506)
-- Support .mid audio [#931](https://github.com/QL-Win/QuickLook/issues/931)
-- Fix VideoViewer time label width for long video
-
-[PEViewer]
-
-- New built-in plugin PEViewer
-
-- New built-in plugin FontViewer
-
+- Add built-in PE viewer plugin
+- Add built-in font viewer plugin
