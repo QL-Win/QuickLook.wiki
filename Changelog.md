@@ -1,12 +1,12 @@
 ## 4.0.1
 
-- Fix style issues in the Search Panel [#1592](https://github.com/QL-Win/QuickLook/issues/1592)
-- Update pt-BR translations in Translations.config
 - Support more Markdown file extensions [#1562](https://github.com/QL-Win/QuickLook/issues/1562), [#1601](https://github.com/QL-Win/QuickLook/issues/1601)
-- Fix volume control not working [#1578](https://github.com/QL-Win/QuickLook/issues/1578)
-- Make .exe installer use MSI path by default [#1596](https://github.com/QL-Win/QuickLook/issues/1596)
-- Delay initialization of MarkdownViewer
 - Support CLI options [#1620](https://github.com/QL-Win/QuickLook/issues/1620)
+- Update pt-BR translations in Translations.config
+- Delay initialization of MarkdownViewer
+- Make .exe installer use MSI path by default [#1596](https://github.com/QL-Win/QuickLook/issues/1596)
+- Fix style issues in the Search Panel [#1592](https://github.com/QL-Win/QuickLook/issues/1592)
+- Fix volume control not working [#1578](https://github.com/QL-Win/QuickLook/issues/1578)
 - Fix exception when checking for updates [#1577](https://github.com/QL-Win/QuickLook/issues/1577)
 
 ## 4.0.0
