@@ -11,6 +11,7 @@
   - [[Double Commander]]
 # Advanced
 - [[Advanced configurations]]
+- [[Command Line]]
 - [[Deployment Topics]]
 - [[Develop, build and integrate]]
 - [[View App Crash Details]]
