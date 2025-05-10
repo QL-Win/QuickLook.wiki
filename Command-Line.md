@@ -11,3 +11,4 @@ e.g.
 quicklook.exe "your/file/path/to/preview" /pin
 quicklook.exe "your/file/path/to/preview" /top
 ```
+Also, you can use `-` as the beginning, such as `-pin`.
