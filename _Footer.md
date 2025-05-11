@@ -1,1 +1,1 @@
-add support for .glb , and .blend files
+add support for .glb , and .blend .STP .STEP files
