@@ -15,6 +15,7 @@
 - [[Deployment Topics]]
 - [[Develop, build and integrate]]
 - [[View App Crash Details]]
+- [[How to uninstall]]
 # FAQs
 - [[Frequently problems]]
 # Credits
