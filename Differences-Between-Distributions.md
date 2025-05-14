@@ -10,7 +10,7 @@
 
 * **The `.exe` installer** allows you to choose the installation directory — for example, %ProgramFiles% (e.g., `C:\Program Files\QuickLook`) — but administrator privileges are required.
 
-* **The `.appx` installer** is a sideload package which is similar to Microsoft Store but uses unauthenticated signatures, and you need to manually install the signature `.crt` before installing.
+* **The `.appx` installer** is a sideload package which is similar to Microsoft Store but uses unauthenticated signatures, and you need to manually install the signature `.crt` before installing. `This package is generally not published to reduce user confusion.`
 
 * **The `.msix` installer** or **Microsoft Store package** is for those who do not want to be bothered by manual upgrades. However, this version is being upgraded slower than other two (1 to 3 working days) and **does not preview selected files in the Open- and Save-File Dialogs**.
 
