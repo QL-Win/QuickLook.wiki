@@ -1,6 +1,4 @@
-# False positive triggered in Windows Defender
-
-Check [#1505](https://github.com/QL-Win/QuickLook/issues/1505)
+See the issue with `wiki` label [click here](https://github.com/QL-Win/QuickLook/issues?q=is%3Aissue%20label%3Awiki).
 
 # Video Not working with illegal characters in path to the file
 
