@@ -1,4 +1,6 @@
-## Different versions provide free choices for different users. If you don’t understand or don’t want to know more, please choose the .msi installation package.
+### Different versions provide free choices for different users.
+
+### If you don’t understand or don’t want to know more, please just use the `.msi` installer.
 
 * **The `.msi` installer** version is most recommended (and also available via Chocolatey). It contains the full features of QuickLook, including previewing selected files in the Open- and Save-File Dialogs.
 
