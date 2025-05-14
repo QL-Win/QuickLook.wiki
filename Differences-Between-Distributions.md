@@ -10,7 +10,9 @@
 
 * **The `.exe` installer** allows you to choose the installation directory — for example, %ProgramFiles% (e.g., `C:\Program Files\QuickLook`) — but administrator privileges are required.
 
-* **Microsoft Store package** is for those who do not want to be bothered by manual upgrades. However, this version is being upgraded slower than other two (1 to 3 working days) and **does not preview selected files in the Open- and Save-File Dialogs**.
+* **The `.appx` installer** is a sideload package which is similar to Microsoft Store but uses unauthenticated signatures, and you need to manually install the signature `.crt` before installing.
+
+* **The `.msix` installer** or **Microsoft Store package** is for those who do not want to be bothered by manual upgrades. However, this version is being upgraded slower than other two (1 to 3 working days) and **does not preview selected files in the Open- and Save-File Dialogs**.
 
 * **The [nightly builds](https://ci.appveyor.com/project/xupefei/quicklook/build/artifacts)** contain the latest features, enhancements and bugfixes. **These builds might not be stable**. It usually takes several weeks before a nightly build is being published to stable channels.
 
