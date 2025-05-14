@@ -2,6 +2,8 @@
 
 ### If you don’t understand or don’t want to know more, please just use the `.msi` installer.
 
+---
+
 * **The `.msi` installer** version is most recommended (and also available via Chocolatey). It contains the full features of QuickLook, including previewing selected files in the Open- and Save-File Dialogs.
 
 * **The `.zip`/`.7z` package** is for those who want a clean and simple experience. However, one needs to [unlock the `.zip` file manually](https://github.com/QL-Win/QuickLook/issues/1#issuecomment-298511170) before extraction, otherwise QuickLook will crash.
