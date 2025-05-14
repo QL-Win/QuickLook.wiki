@@ -1,6 +1,6 @@
-### Different versions provide free choices for different users.
-
-### If you don’t understand or don’t want to know more, please just use the `.msi` installer.
+> ### Different versions provide free choices for different users.
+> 
+> ### If you don’t understand or don’t want to know more, please just use the `.msi` installer.
 
 ------
 
