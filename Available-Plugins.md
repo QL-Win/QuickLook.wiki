@@ -31,7 +31,7 @@ Plugin | Last Update | DL | Description
 [SumatraPDFReader] v1 | 2025-01-05 | [Link][29] | Preview multi-format (EPUB, MOBI, CBZ, CBR, FB2, CHM, XPS, DjVu) from [SumatraPDF](https://github.com/sumatrapdfreader/sumatrapdf). But SumatraPDF Reader is not a replacement of PDF Viewer for QuickLook.
 [IDManViewer] v1 | 2025-4-29 | [Link][30] | Preview the Internet Download Manager (IDM) queue file.
 [SqliteViewer] v0.2 | 2025-04-29 | [Link][31] | 无需安装 SQLite 工具即可预览 SQLite 文件. No need to install any SQLite tools to preview SQLite files.
-[ExifTool] v1 | 2025-04-29 | [Link][32] | Preview files whose formats are supported by ExifTool, such as Adobe InDesign files (*.indd, *.indt).
+[ExifTool] v1 | 2025-05-22 | [Link][32] | Preview files whose formats are supported by ExifTool, such as Adobe InDesign files (`.indd`, `.indt`).
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
