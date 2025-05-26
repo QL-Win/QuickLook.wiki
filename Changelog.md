@@ -1,3 +1,18 @@
+## 4.0.2
+
+[Major Change]
+
+- Support .pcx image [#1638](https://github.com/QL-Win/QuickLook/issues/1638)
+- Improve PE parsing with extended buffer size
+- Fix flickering [#1628](https://github.com/QL-Win/QuickLook/issues/1628)
+- Fix DpiAwareness for PerMonitor [#1626](https://github.com/QL-Win/QuickLook/issues/1626)
+
+[Small Change]
+
+- Hide PEViewer Title just like InfoPanel
+- Avoid audio cover null exception in xaml
+- Fix long path issue [#1643](https://github.com/QL-Win/QuickLook/issues/1643) (Only the C++ Native Fixed)
+
 ## 4.0.1
 
 - Support more Markdown file extensions [#1562](https://github.com/QL-Win/QuickLook/issues/1562), [#1601](https://github.com/QL-Win/QuickLook/issues/1601)
