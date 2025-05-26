@@ -1,3 +1,9 @@
+## 4.0.3
+
+Working...
+
+- Fix long path issue [#1643](https://github.com/QL-Win/QuickLook/issues/1643)
+
 ## 4.0.2
 
 [Major Change]
@@ -11,7 +17,6 @@
 
 - Hide PEViewer Title just like InfoPanel
 - Avoid audio cover null exception in xaml
-- Fix long path issue [#1643](https://github.com/QL-Win/QuickLook/issues/1643) (Only the C++ Native Fixed)
 
 ## 4.0.1
 
