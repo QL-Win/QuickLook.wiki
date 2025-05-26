@@ -1,5 +1,6 @@
 # What's NEW!
 - [[Changelog]]
+- [[Milestones]]
 # General
 - [[Differences Between Distributions]]
 - [[Supported File Types]]
