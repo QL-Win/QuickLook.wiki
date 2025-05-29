@@ -1,11 +1,11 @@
 ## List of plugins
 Plugin | Last Update | DL | Description
 ------ | --------- | :----------: | -----------
-~~[EpubViewer] v1~~ | ~~2018-09-02~~ | ~~[Link][1]~~ | View `.epub` ebooks. ‼️This project has not been maintained for many years, please use [SumatraPDFReader][29] instead‼️
+~~[EpubViewer] v1~~ | ~~2018-09-02~~ | ~~[Link][1]~~ | ~~View `.epub` ebooks.~~ ‼️This project has not been maintained for many years, please use [SumatraPDFReader][29] instead‼️
 [OfficeViewer] v5 | 2024-12-11| [Link][2] | View Office formats **without installing MS Office**
 [OfficeViewer-Native] v2 | 2024-12-17 | [Link][3] | View Office formats **when you have MS Office/WPS Office installed (Use at your own risk, see \*1 below)**
 [HelixViewer] v1.0.1-beta | 2018-10-24 | [Link][4] | A plugin for viewing 3D models, supports `.stl`, `.obj`, `.3ds`, `.lwo` & `.ply`
-~~[FontViewer] v1.0.0~~ | ~~2018-10-23~~ | ~~[Link][5]~~ | ~~A plugin for viewing font files, supports `.otf` & `.ttf` **:bangbang:Doesn't work with QL 3.7 atm:bangbang:**~~
+~~[FontViewer] v1.0.0~~ | ~~2018-10-23~~ | ~~[Link][5]~~ | ~~A plugin for viewing font files, supports `.otf` & `.ttf`~~ **:bangbang:Doesn't work with QL 3.7 atm:bangbang:**
 [ShapefileViewer] v1.0.1 | 2019-01-12 | [Link][6] | Preview ESRI `.shp` Shapefiles
 [PostScriptViewer] v1 | 2020-05-10 | [Link][7] | Preview PostScript `.ps` and `.eps` files
 [ApkViewer] v1.3.5 | 2023-01-15 | [Link][8] | Preview Android package `.apk`
