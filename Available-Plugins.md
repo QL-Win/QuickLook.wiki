@@ -34,6 +34,7 @@ Plugin | Last Update | DL | Description
 [SqliteViewer] v0.2 | 2025-04-29 | [Link][31] | 无需安装 SQLite 工具即可预览 SQLite 文件. No need to install any SQLite tools to preview SQLite files.
 [ExifTool] v1 | 2025-05-22 | [Link][32] | Preview files whose formats are supported by ExifTool, such as Adobe InDesign files (`.indd`, `.indt`).
 [CADImport] v1 | 2025-06-10 | [Link][34] | Preview CAD file formats (`.dwg`, `.dxf`, `.plt`, `.cgm`).
+[AdobeXDThumbnailViewer] v1 | 2025-06-11 | [Link][35] | Preview Adobe XD file (`.xd`).
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -134,6 +135,9 @@ Plugin | Last Update | DL | Description
 
 [CADImport]: https://github.com/emako/QuickLook.Plugin.CADImport
 [34]: https://github.com/emako/QuickLook.Plugin.CADImport/releases
+
+[AdobeXDThumbnailViewer]: https://github.com/emako/QuickLook.Plugin.AdobeXDThumbnailViewer
+[35]: https://github.com/emako/QuickLook.Plugin.AdobeXDThumbnailViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
