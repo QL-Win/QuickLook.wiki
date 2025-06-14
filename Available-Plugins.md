@@ -35,6 +35,7 @@ Plugin | Last Update | DL | Description
 [ExifTool] v1 | 2025-05-22 | [Link][32] | Preview files whose formats are supported by ExifTool, such as Adobe InDesign files (`.indd`, `.indt`).
 [CADImport] v1 | 2025-06-10 | [Link][34] | Preview CAD file formats (`.dwg`, `.dxf`, `.plt`, `.cgm`).
 [AdobeXDThumbnailViewer] v1 | 2025-06-11 | [Link][35] | Preview Adobe XD file (`.xd`).
+[PianoRollViewer] v0.1 | 2025-06-14 | [Link][36] | Preview `.mid`, `.midi` and `.ustx` in piano roll
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -138,6 +139,9 @@ Plugin | Last Update | DL | Description
 
 [AdobeXDThumbnailViewer]: https://github.com/emako/QuickLook.Plugin.AdobeXDThumbnailViewer
 [35]: https://github.com/emako/QuickLook.Plugin.AdobeXDThumbnailViewer/releases
+
+[PianoRollViewer]: https://github.com/xunmengshe/QuickLook.Plugin.PianoRollViewer
+[36]: https://github.com/xunmengshe/QuickLook.Plugin.PianoRollViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
