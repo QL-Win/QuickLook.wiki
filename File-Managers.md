@@ -16,6 +16,7 @@
 
 **Note:** Due to the limitation of Windows Sandbox, these managers need an additional tool to work with the Store version of QuickLook. Click [here](Develop,-build-and-integrate#integrating-with-file-managers) for details.
 
+ - [yazi](https://github.com/sxyazi/yazi) ( Just install the [plugin](https://github.com/pu-007/quicklook.yazi) )
  - [fman](https://fman.io/) (Just specify the path to `QuickLook.exe` on first use of <kbd>F3</kbd>)<sup>[2](#f2)</sup>.
  - FreeCommander (setup explained [here](https://github.com/QL-Win/QuickLook/issues/652#issuecomment-630342777))
  - Total Commander (setup explained [here](Total-Commander))
