@@ -36,6 +36,7 @@ Plugin | Last Update | DL | Description
 [CADImport] v1 | 2025-06-10 | [Link][34] | Preview CAD file formats (`.dwg`, `.dxf`, `.plt`, `.cgm`).
 [AdobeXDThumbnailViewer] v1 | 2025-06-11 | [Link][35] | Preview Adobe XD file (`.xd`).
 [PianoRollViewer] v0.1 | 2025-06-14 | [Link][36] | Preview `.mid`, `.midi`, `.svp`, `.ust` and `.ustx` in piano roll
+[WavLabelViewer] v1.0.0 | 2025-09-23 | [Link][37] | Preview `.lab`, More detailed previews if `.lab` and `.wav` are present
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -142,6 +143,9 @@ Plugin | Last Update | DL | Description
 
 [PianoRollViewer]: https://github.com/xunmengshe/QuickLook.Plugin.PianoRollViewer
 [36]: https://github.com/xunmengshe/QuickLook.Plugin.PianoRollViewer/releases
+
+[WavLabelViewer]: https://github.com/Cardroid/QuickLook.Plugin.WavLabelViewer
+[37]: https://github.com/Cardroid/QuickLook.Plugin.WavLabelViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
