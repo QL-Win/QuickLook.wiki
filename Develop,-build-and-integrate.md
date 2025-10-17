@@ -24,7 +24,7 @@ Get the code sample from https://github.com/QL-Win/QuickLook/issues/557 or the a
 ## Build the code yourself
 
 1. Install Git, VS2022 and [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/).
-2. Install WiX and VS2022 extension: https://wixtoolset.org/releases/.
+2. Install WiX and VS2022 extension: https://github.com/wixtoolset/wix3/releases.
 2. Clone this repo, do remember to clone submodules (for QuickLook.Common).
 3. Set PowerShell execution policy to `unrestricted` ([how-to](https://www.mssqltips.com/sqlservertip/2702/setting-the-powershell-execution-policy/)). 
 4. Double-click on *QuickLook.sln*, select build profile `Release`, and build the solution.
