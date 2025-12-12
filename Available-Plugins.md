@@ -38,6 +38,7 @@ Plugin | Last Update | DL | Description
 [PianoRollViewer] v0.1 | 2025-06-14 | [Link][36] | Preview `.mid`, `.midi`, `.svp`, `.ust` and `.ustx` in piano roll
 [WavLabelViewer] v1.0.0 | 2025-09-23 | [Link][37] | Preview `.lab`, More detailed previews if `.lab` and `.wav` are present
 [DumpBin] v1.0 | 2025-12-10 | [Link][38] | Preview `.dll`,`.lib` files through the VistualStudio dumpbin tool
+[HWPViewer] v0.0.1 | 2025-12-12 | [Link][39] | Preview `.hwp`,Hancom Hangul file.
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -150,6 +151,9 @@ Plugin | Last Update | DL | Description
 
 [DumpBin]: https://github.com/luzi1024/QuickLook.Plugin.DumpBin
 [38]: https://github.com/luzi1024/QuickLook.Plugin.DumpBin/releases
+
+[HwpViewer]: https://github.com/syehoonkim/Quicklook.Plugin.HwpViewer
+[39]: https://github.com/syehoonkim/Quicklook.Plugin.HwpViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
