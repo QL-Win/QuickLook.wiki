@@ -153,7 +153,7 @@ Plugin | Last Update | DL | Description
 [38]: https://github.com/luzi1024/QuickLook.Plugin.DumpBin/releases
 
 [HwpViewer]: https://github.com/syehoonkim/Quicklook.Plugin.HwpViewer
-[39]: https://github.com/syehoonkim/Quicklook.Plugin.HwpViewer/releases
+[39]: https://github.com/syehoonkim/QuickLook.Plugin.HwpViewer/releases
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
