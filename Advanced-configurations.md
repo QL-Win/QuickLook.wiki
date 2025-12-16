@@ -42,7 +42,7 @@ Open `QuickLook.Plugin.ImageViewer.config` with a text editor.
 * To disable conversion, write: `<UseColorProfile>False</UseColorProfile>` or delete the existing line.
 * To enable conversion, write: `<UseColorProfile>True</UseColorProfile>`.
 
-#### Enable/disable modern messagebox (since v3.8.0)
+#### Enable/disable modern messagebox (since v3.8.0 until v4.2.0, deprecated)
 
 Default is `True` (enable modern messagebox).
 
@@ -57,3 +57,17 @@ Open `QuickLook.Plugin.TextViewer.config` with a text editor.
 
 * To disable the dark theme, write: `<AllowDarkTheme>False</AllowDarkTheme>` or delete the existing line.
 * To enable the dark theme, write: `<AllowDarkTheme>True</AllowDarkTheme>`.
+
+#### Show in/hide from the taskbar (since v4.3.0)
+
+Default is `False` (do not show in the taskbar). When enabled, it displays a window icon in the taskbar, which indicates whether a preview window is open especially when pinned.
+
+-   To show in the taskbar, write: `<ShowInTaskbar>True</ShowInTaskbar>`.
+-   To hide from the taskbar, write: `<ShowInTaskbar>False</ShowInTaskbar>` or delete the existing line.
+
+#### Enable/disable automatic update check at startup (since v4.3.0)
+
+Default is `False` (enable automatic update check).
+
+-   To disable the check, write: `<DisableAutoUpdateCheck>True</DisableAutoUpdateCheck>`.
+-   To enable the check, write: `<DisableAutoUpdateCheck>False</DisableAutoUpdateCheck>` or delete the existing line.
