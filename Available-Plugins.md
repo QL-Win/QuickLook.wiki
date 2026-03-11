@@ -39,6 +39,7 @@ Plugin | Last Update | DL | Description
 [WavLabelViewer] v1.0.0 | 2025-09-23 | [Link][37] | Preview `.lab`, More detailed previews if `.lab` and `.wav` are present
 [DumpBin] v1.0 | 2025-12-10 | [Link][38] | Preview `.dll`,`.lib` files through the VistualStudio dumpbin tool
 [HWPViewer] v0.0.1 | 2025-12-12 | [Link][39] | Preview `.hwp`,Hancom Hangul file.
+[AFH5] v0.1.1 | 2026-03-11 | [Link][40] | Preview Ansys Fluent `.cas.h5` file.
 
 [EpubViewer]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer
 [1]: https://github.com/QL-Win/QuickLook.Plugin.EpubViewer/releases
@@ -154,6 +155,9 @@ Plugin | Last Update | DL | Description
 
 [HwpViewer]: https://github.com/syehoonkim/Quicklook.Plugin.HwpViewer
 [39]: https://github.com/syehoonkim/QuickLook.Plugin.HwpViewer/releases
+
+[AFH5]: https://github.com/umaybe/QuickLook.Plugin.AFH5
+[40]: https://github.com/umaybe/QuickLook.Plugin.AFH5/release
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
