@@ -29,6 +29,8 @@ Plugin | Last Update | DL | Description
 [HwpViewer](https://github.com/syehoonkim/QuickLook.Plugin.HwpViewer) v0.0.1 | 2025-12-12 | [Link](https://github.com/syehoonkim/QuickLook.Plugin.HwpViewer/releases) | Preview `.hwp`,Hancom Hangul file.
 [AFH5](https://github.com/umaybe/QuickLook.Plugin.AFH5) v0.1.1 | 2026-03-11 | [Link](https://github.com/umaybe/QuickLook.Plugin.AFH5/release) | Preview Ansys Fluent `.cas.h5` file.
 [Hdf5Viewer](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer) v1.0.0 | 2026-03-21 | [Link](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer/releases) | Preview HDF5 `.h5`, `.hdf5`, `.hdf`, or `.he5` files.
+[DuilibPreview](https://github.com/emako/QuickLook.Plugin.DuilibPreview) v1 | 2026-01-21 | [Link](https://github.com/emako/QuickLook.Plugin.DuilibPreview/releases) | 用于直接预览 [Duilib](https://github.com/duilib/duilib) 界面布局文件 (.xml)
+
 
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
