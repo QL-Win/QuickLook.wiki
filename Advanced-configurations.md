@@ -71,3 +71,11 @@ Default is `False` (enable automatic update check).
 
 -   To disable the check, write: `<DisableAutoUpdateCheck>True</DisableAutoUpdateCheck>`.
 -   To enable the check, write: `<DisableAutoUpdateCheck>False</DisableAutoUpdateCheck>` or delete the existing line.
+
+#### Show in/hide from the taskbar (since v4.4.0)
+
+Default is `True` (show the icon).
+
+-   To show in the taskbar, write: `<HideWindowsTaskbarIcon>False</HideWindowsTaskbarIcon>` or delete the existing line.
+-   To hide from the taskbar, write: `<HideWindowsTaskbarIcon>True</HideWindowsTaskbarIcon>`
+
