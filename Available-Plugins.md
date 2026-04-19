@@ -30,8 +30,7 @@ Plugin | Last Update | DL | Description
 [AFH5](https://github.com/umaybe/QuickLook.Plugin.AFH5) v0.2.0 | 2026-04-09 | [Link](https://github.com/umaybe/QuickLook.Plugin.AFH5/release) | Preview Ansys Fluent `.cas.h5`, `.msh.h5` file.
 [Hdf5Viewer](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer) v1.0.0 | 2026-03-21 | [Link](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer/releases) | Preview HDF5 `.h5`, `.hdf5`, `.hdf`, or `.he5` files.
 [DuilibPreview](https://github.com/emako/QuickLook.Plugin.DuilibPreview) v1 | 2026-01-21 | [Link](https://github.com/emako/QuickLook.Plugin.DuilibPreview/releases) | 用于直接预览 [Duilib](https://github.com/duilib/duilib) 界面布局文件 (.xml)
-
-
+[EnhancedPreview](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview) v1 | 2026-04-19 | [Link](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview/releases/tag/AutoLoad) | 用于为指定类型文件配置自动重载及窗口位置
 \*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
 
 _If you have developed a new plugin, feel free to add it here._
