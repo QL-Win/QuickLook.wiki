@@ -10,6 +10,7 @@
   - [[Total Commander]]
   - [[XYplorer]]
   - [[Double Commander]]
+  - [[File Pilot]]
 # Advanced
 - [[Advanced configurations]]
 - [[Command Line]]
