@@ -3,7 +3,7 @@ Plugin | Last Update | DL | Description
 ------ | --------- | :----------: | -----------
 [OfficeViewer](https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer) v6 | 2025-12-18| [Link](https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer/releases) | View Office formats **without installing MS Office**
 [PdfViewer-Native](https://github.com/QL-Win/QuickLook.Plugin.PdfViewer-Native) v2 | 2025-05-29 | [Link](https://github.com/QL-Win/QuickLook.Plugin.PdfViewer-Native/releases) | View the PDF files with WebView2
-[ShapefileViewer](https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer) v1.0.1 | 2019-01-12 | [Link](https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer/releases) | Preview ESRI `.shp` Shapefiles
+[ShapefileViewer](https://github.com/emako/QuickLook.Plugin.ShapefileViewer) v2 | 2026-05-12 | [Link](https://github.com/emako/QuickLook.Plugin.ShapefileViewer/releases) | Preview ESRI `.shp` Shapefiles
 [PostScriptViewer](https://github.com/QL-Win/QuickLook.Plugin.PostScriptViewer) v1 | 2020-05-10 | [Link](https://github.com/QL-Win/QuickLook.Plugin.PostScriptViewer/releases) | Preview PostScript `.ps` and `.eps` files
 [ApkViewer](https://github.com/canheo136/QuickLook.Plugin.ApkViewer) v1.3.5 | 2023-01-15 | [Link](https://github.com/canheo136/QuickLook.Plugin.ApkViewer/releases) | Preview Android package `.apk`
 [FitsViewer](https://github.com/siyu6974/QuickLook.Plugin.FitsViewer) v1.0 | 2024-01-12 | [Link](https://github.com/siyu6974/QuickLook.Plugin.FitsViewer/releases) | Preview astrophotography FITS image (`.fits`, `.fit`)
@@ -31,7 +31,7 @@ Plugin | Last Update | DL | Description
 [Hdf5Viewer](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer) v1.0.0 | 2026-03-21 | [Link](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer/releases) | Preview HDF5 `.h5`, `.hdf5`, `.hdf`, or `.he5` files.
 [DuilibPreview](https://github.com/emako/QuickLook.Plugin.DuilibPreview) v1 | 2026-01-21 | [Link](https://github.com/emako/QuickLook.Plugin.DuilibPreview/releases) | 用于直接预览 [Duilib](https://github.com/duilib/duilib) 界面布局文件 (.xml)
 [EnhancedPreview](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview) v1 | 2026-04-19 | [Link](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview/releases/tag/AutoLoad) | 用于为指定类型文件配置自动重载及窗口位置
-\*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.
+\*1: Native installation only. Office 365 installed from Windows Store is not supported by this plugin. This plugin is not stable, meaning it may or may not work for you. We recommend using another Office plugin.|||
 
 _If you have developed a new plugin, feel free to add it here._
 
@@ -51,6 +51,7 @@ _If you have developed a new plugin, feel free to add it here._
 | ~~[LottieFilesViewer](https://github.com/emako/QuickLook.Plugin.LottieFilesViewer) v1~~ | ~~2024-12-29~~ | ~~[Link](https://github.com/emako/QuickLook.Plugin.LottieFilesViewer/releases)~~ | ~~Preview LottieFiles file formats, like `.lottie`, `.json` and `.lottie.json`.~~ |
 | ~~[FigmaThumbnailViewer](https://github.com/emako/QuickLook.Plugin.FigmaThumbnailViewer) v1.0.0~~ | ~~2024-09-24~~ | [Link](https://github.com/emako/QuickLook.Plugin.FigmaThumbnailViewer/releases) | ~~Preview figma file formats, like `.fig` and support dark mode~~ |
 | ~~[XMindThumbnailViewer](https://github.com/emako/QuickLook.Plugin.XMindThumbnailViewer) v1.0.0~~ | ~~2024-07-13~~ | ~~[Link](https://github.com/emako/QuickLook.Plugin.XMindThumbnailViewer/releases)~~ | ~~Preview `.xmind` file, and support dark mode~~             |
+| ~~[ShapefileViewer](https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer) v1.0.1~~ | ~~2019-01-12~~ | ~~[Link](https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer/releases)~~ | ~~Preview ESRI `.shp` Shapefiles~~                           |
 
 ## How to install or upgrade a plugin
 
