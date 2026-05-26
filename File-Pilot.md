@@ -3,6 +3,9 @@ From [Discord | Quicklook integration option needed.](https://discord.com/channe
 
 ---
 
+<img width="409" height="327" alt="image" src="https://github.com/user-attachments/assets/9cda3006-c0a8-46e6-b954-dfa5961d3d59" />
+
+
 Setup instructions:
 
 Install AutoHotKey: https://www.autohotkey.com/download/
