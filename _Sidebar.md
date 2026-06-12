@@ -11,6 +11,7 @@
   - [[XYplorer]]
   - [[Double Commander]]
   - [[File Pilot]]
+  - [[Sigma File Manager]]
 # Advanced
 - [[Advanced configurations]]
 - [[Command Line]]
