@@ -11,7 +11,7 @@
  - QTTabBar<sup>[1](#f1)</sup>
  - [One Commander](https://onecommander.com) - appears to only work with the Microsoft Store version of Quicklook
  - [Ritt](https://ritt.app)
- - [IDM(Internet Download Manager)](https://www.internetdownloadmanager.com/) - supported by plugin [here](https://github.com/emako/QuickLook.Plugin.IDManViewer)
+ - [IDM(Internet Download Manager)](https://www.internetdownloadmanager.com/)
 
 ### File managers that need a bit of configuration
 
