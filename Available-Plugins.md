@@ -31,7 +31,7 @@ Plugin | Last Update | DL | Description
 [Hdf5Viewer](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer) v1.0.0 | 2026-03-21 | [Link](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer/releases) | Preview HDF5 `.h5`, `.hdf5`, `.hdf`, or `.he5` files.
 [DuilibPreview](https://github.com/emako/QuickLook.Plugin.DuilibPreview) v1 | 2026-01-21 | [Link](https://github.com/emako/QuickLook.Plugin.DuilibPreview/releases) | 用于直接预览 [Duilib](https://github.com/duilib/duilib) 界面布局文件 (.xml)
 [EnhancedPreview](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview) v1 | 2026-04-19 | [Link](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview/releases/tag/AutoLoad) | 用于为指定类型文件配置自动重载及窗口位置
-[GitFolderViewer](https://github.com/Chendaqian/QuickLook.Plugin.GitFolderViewerw) v1 | 2026-06-03 | [Link](https://github.com/Chendaqian/QuickLook.Plugin.GitFolderViewer/releases/tag/v1.0.0) | 在资源管理器中按空格键即可预览 .git 文件夹信息
+[GitFolderViewer](https://github.com/Chendaqian/QuickLook.Plugin.GitFolderViewer) v1 | 2026-06-03 | [Link](https://github.com/Chendaqian/QuickLook.Plugin.GitFolderViewer/releases/tag/v1.0.0) | 在资源管理器中按空格键即可预览 .git 文件夹信息
 [MIQ](https://github.com/marcoduering/MIQ-Win) v1.0.0 | 2026-06-09 | [Link](https://github.com/marcoduering/MIQ-Win/releases) | Interactive preview of medical volume images in research formats: NIfTI `.nii`, `.nii.gz`; FreeSurfer `.mgh`, `.mgz`; MRtrix `.mif`, `.mif.gz`; NRRD `.nrrd`
 
 
