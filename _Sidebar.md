@@ -12,6 +12,7 @@
   - [[Double Commander]]
   - [[File Pilot]]
   - [[Sigma File Manager]]
+  - [[Dolphin]]
 # Advanced
 - [[Advanced configurations]]
 - [[Command Line]]
