@@ -33,7 +33,7 @@ Plugin | Last Update | DL | Description
 [EnhancedPreview](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview) v1 | 2026-04-19 | [Link](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview/releases/tag/AutoLoad) | 用于为指定类型文件配置自动重载及窗口位置
 [GitFolderViewer](https://github.com/Chendaqian/QuickLook.Plugin.GitFolderViewer) v1 | 2026-06-03 | [Link](https://github.com/Chendaqian/QuickLook.Plugin.GitFolderViewer/releases/tag/v1.0.0) | 在资源管理器中按空格键即可预览 .git 文件夹信息
 [MIQ](https://github.com/marcoduering/MIQ-Win) v1.0.0 | 2026-06-09 | [Link](https://github.com/marcoduering/MIQ-Win/releases) | Interactive preview of medical volume images in research formats: NIfTI `.nii`, `.nii.gz`; FreeSurfer `.mgh`, `.mgz`; MRtrix `.mif`, `.mif.gz`; NRRD `.nrrd`
-[XdfViewer](https://github.com/nielsr2/QuickLook.Plugin.XdfViewer) v1.0.0 | 2026-07-20 | [Link](https://github.com/nielsr2/QuickLook.Plugin.XdfViewer/releases) | Preview XDF `.xdf` recordings (as used in [LabRecorder](https://github.com/labstreaminglayer/App-LabRecorder) / [Lab Streaming Layer](https://github.com/sccn/labstreaminglayer) : per-stream overview, markers, and zoomable per-channel waveforms
+[XdfViewer](https://github.com/nielsr2/QuickLook.Plugin.XdfViewer) v1.0.0 | 2026-07-20 | [Link](https://github.com/nielsr2/QuickLook.Plugin.XdfViewer/releases) | Preview XDF `.xdf` recordings (as used in [LabRecorder](https://github.com/labstreaminglayer/App-LabRecorder) / [Lab Streaming Layer](https://github.com/sccn/labstreaminglayer)) : per-stream overview, markers, and zoomable per-channel waveforms
 
 _If you have developed a new plugin, feel free to add it here._
 
