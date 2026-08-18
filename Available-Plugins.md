@@ -35,6 +35,7 @@ Plugin | Last Update | DL | Description
 [GitFolderViewer](https://github.com/Chendaqian/QuickLook.Plugin.GitFolderViewer) v1 | 2026-06-03 | [Link](https://github.com/Chendaqian/QuickLook.Plugin.GitFolderViewer/releases/tag/v1.0.0) | 在资源管理器中按空格键即可预览 .git 文件夹信息
 [MIQ](https://github.com/marcoduering/MIQ-Win) v1.0.0 | 2026-06-09 | [Link](https://github.com/marcoduering/MIQ-Win/releases) | Interactive preview of medical volume images in research formats: NIfTI `.nii`, `.nii.gz`; FreeSurfer `.mgh`, `.mgz`; MRtrix `.mif`, `.mif.gz`; NRRD `.nrrd`
 [XdfViewer](https://github.com/nielsr2/QuickLook.Plugin.XdfViewer) v1.0.0 | 2026-07-20 | [Link](https://github.com/nielsr2/QuickLook.Plugin.XdfViewer/releases) | Preview XDF `.xdf` recordings (as used in [LabRecorder](https://github.com/labstreaminglayer/App-LabRecorder) / [Lab Streaming Layer](https://github.com/sccn/labstreaminglayer)) : per-stream overview, markers, and zoomable per-channel waveforms
+[GitViewer](https://github.com/kanami09/QL-GitViewer) v0.1.0 | 2026-08-18 | [Link](https://github.com/kanami09/QL-GitViewer/releases) | Preview git repositories (overview, commits, branches, tags, remotes) by calling `git.exe` directly, so results always match your local git config, `.gitignore` semantics, worktrees and submodules. / 使用 `git.exe` 来预览 Git 仓库（概览、提交、分支、标签、远程仓库），因此显示结果始终与本地 Git 配置、`.gitignore` 规则、工作目录和子模块保持一致。 |
 
 _If you have developed a new plugin, feel free to add it here._
 
