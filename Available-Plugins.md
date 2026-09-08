@@ -39,6 +39,7 @@ Plugin | Last Update | DL | Description
 [PagViewer](https://github.com/yancongya/QuickLook.Plugin.PagViewer) v1.0 | 2025-08-27 | [Link](https://github.com/yancongya/QuickLook.Plugin.PagViewer/releases) | Preview Tencent PAG animation files (`.pag`) using libpag WebAssembly. / 使用 libpag WebAssembly 引擎预览腾讯 PAG 动画文件 (`.pag`)
 [SvgaViewer](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer) v1.0 | 2025-08-27 | [Link](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer/releases) | Preview SVGA animation files (`.svga`) with full 1.x/2.x support. / 预览 SVGA 动画文件 (`.svga`)，完整支持 1.x/2.x 格式
 [ComfyWebpViewer](https://github.com/swankywu/QuickLook.Plugin.ComfyWebpViewer) v1.0.0 | 2026-09-01 | [Link](https://github.com/swankywu/QuickLook.Plugin.ComfyWebpViewer/releases) | Preview ComfyUI-generated WebP (static / lossless / animated) with embedded prompt & workflow metadata; bypasses QuickLook's exiv2 XML crash on ComfyUI files.
+[SnpViewer](https://github.com/riverstill/quicklook-plugin-snpviewer)  v1.0.0 | 2026-09-08 | [Link](https://github.com/riverstill/quicklook-plugin-snpviewer/releases) | Preview Touchstone S-parameter files (`.s1p`–`.s8p`, `.snp`, `.ts`) with OxyPlot frequency-response charts. / 空格预览 Touchstone S 参数文件频响曲线
 
 _If you have developed a new plugin, feel free to add it here._
 
