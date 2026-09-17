@@ -40,6 +40,7 @@ Plugin | Last Update | DL | Description
 [SvgaViewer](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer) v1.0 | 2025-08-27 | [Link](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer/releases) | Preview SVGA animation files (`.svga`) with full 1.x/2.x support. / 预览 SVGA 动画文件 (`.svga`)，完整支持 1.x/2.x 格式
 [ComfyWebpViewer](https://github.com/swankywu/QuickLook.Plugin.ComfyWebpViewer) v1.0.0 | 2026-09-01 | [Link](https://github.com/swankywu/QuickLook.Plugin.ComfyWebpViewer/releases) | Preview ComfyUI-generated WebP (static / lossless / animated) with embedded prompt & workflow metadata; bypasses QuickLook's exiv2 XML crash on ComfyUI files.
 [SnpViewer](https://github.com/riverstill/quicklook-plugin-snpviewer)  v1.0.0 | 2026-09-08 | [Link](https://github.com/riverstill/quicklook-plugin-snpviewer/releases) | Preview Touchstone S-parameter files (`.s1p`–`.s8p`, `.snp`, `.ts`) with OxyPlot frequency-response charts. / 空格预览 Touchstone S 参数文件频响曲线
+[PbpViewer](https://github.com/Xalk07/QuickLook.Plugin.PbpViewer)  v1.0.0 | 2026-09-17 | [Link](https://github.com/Xalk07/QuickLook.Plugin.PbpViewer/releases) | Preview `.pbp` file. (`EBOOT.PBP`). Used in Sony PSP, PS3 consoles.
 
 _If you have developed a new plugin, feel free to add it here._
 
