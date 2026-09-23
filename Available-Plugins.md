@@ -42,6 +42,7 @@ Plugin | Last Update | DL | Description
 [SnpViewer](https://github.com/riverstill/quicklook-plugin-snpviewer)  v1.0.0 | 2026-09-08 | [Link](https://github.com/riverstill/quicklook-plugin-snpviewer/releases) | Preview Touchstone S-parameter files (`.s1p`–`.s8p`, `.snp`, `.ts`) with OxyPlot frequency-response charts. / 空格预览 Touchstone S 参数文件频响曲线
 [PbpViewer](https://github.com/Xalk07/QuickLook.Plugin.PbpViewer)  v1.0.3 | 2026-09-21 | [Link](https://github.com/Xalk07/QuickLook.Plugin.PbpViewer/releases) | Preview `.pbp` file. (`EBOOT.PBP`). Used in Sony PSP, PS3 consoles.
 [StickyPosition](https://github.com/bencsmartucph/QuickLook.Plugin.StickyPosition) v1.1.0 | 2026-09-17 | [Link](https://github.com/bencsmartucph/QuickLook.Plugin.StickyPosition/releases) | Remembers the preview window's position and size per file type and opens it there with no jump. Drag once to set; ⋯ menu to lock or forget.
+[IsoViewer](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer)  v1.0.0 | 2026-09-23 | [Link](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer/releases) | Preview `.iso` file. `PSP Game/Video/Audio UMD` metadata + file tree; other `ISOs` show file tree.
 
 _If you have developed a new plugin, feel free to add it here._
 
