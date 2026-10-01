@@ -44,6 +44,7 @@ Plugin | Last Update | DL | Description
 [StickyPosition](https://github.com/bencsmartucph/QuickLook.Plugin.StickyPosition) v1.1.0 | 2026-09-17 | [Link](https://github.com/bencsmartucph/QuickLook.Plugin.StickyPosition/releases) | Remembers the preview window's position and size per file type and opens it there with no jump. Drag once to set; ⋯ menu to lock or forget.
 [IsoViewer](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer)  v1.0.0 | 2026-09-23 | [Link](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer/releases) | Preview `.iso` file. `PSP Game/Video/Audio UMD` metadata + file tree; other `ISOs` show file tree.
 [BlenderViewer](https://github.com/miguelo96/QuickLook.Plugin.Blender)  v1.0.0 | 2026-09-24 | [Link](https://github.com/miguelo96/QuickLook.Plugin.Blender/releases) | Preview Blender (`.blend`, `.blend1`) files with automatic HD rendering, caching, and smooth zoom/pan.
+[SlbViewer](https://github.com/HexTTX/QuickLook.Plugin.SlbViewer) v1.0.0 | 2026-10-02 | [Link](https://github.com/HexTTX/QuickLook.Plugin.SlbViewer/releases) | Preview AutoCAD Slide (`.sld`) and Slide Library (`.slb`) files / 空格预览 AutoCAD 幻灯片与幻灯片库文件
 _If you have developed a new plugin, feel free to add it here._
 
 ## List of legacy plugins
