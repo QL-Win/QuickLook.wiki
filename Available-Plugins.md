@@ -28,7 +28,7 @@ Plugin | Last Update | DL | Description
 [WavLabelViewer](https://github.com/Cardroid/QuickLook.Plugin.WavLabelViewer) v1.0.0 | 2025-09-23 | [Link](https://github.com/Cardroid/QuickLook.Plugin.WavLabelViewer/releases) | Preview `.lab`, More detailed previews if `.lab` and `.wav` are present
 [DumpBin](https://github.com/luzi1024/QuickLook.Plugin.DumpBin) v1.1 | 2025-12-26 | [Link](https://github.com/luzi1024/QuickLook.Plugin.DumpBin/releases) | Preview `.dll`,`.lib` files through the VistualStudio dumpbin tool
 [HwpViewer](https://github.com/syehoonkim/QuickLook.Plugin.HwpViewer) 0.2.1 | 2026-04-23 | [Link](https://github.com/syehoonkim/QuickLook.Plugin.HwpViewer/releases) | Preview `.hwp`,Hancom Hangul file.
-[AFH5](https://github.com/umaybe/QuickLook.Plugin.AFH5) v0.2.0 | 2026-04-09 | [Link](https://github.com/umaybe/QuickLook.Plugin.AFH5/release) | Preview Ansys Fluent `.cas.h5`, `.msh.h5` file.
+[AFH5](https://github.com/aiwaonly/QuickLook.Plugin.AFH5) v0.2.0 | 2026-04-09 | [Link](https://github.com/aiwaonly/QuickLook.Plugin.AFH5/release) | Preview Ansys Fluent `.cas.h5`, `.msh.h5` file.
 [Hdf5Viewer](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer) v1.0.0 | 2026-03-21 | [Link](https://github.com/f1ynng8/QuickLook.Plugin.Hdf5Viewer/releases) | Preview HDF5 `.h5`, `.hdf5`, `.hdf`, or `.he5` files.
 [DuilibPreview](https://github.com/emako/QuickLook.Plugin.DuilibPreview) v1 | 2026-01-21 | [Link](https://github.com/emako/QuickLook.Plugin.DuilibPreview/releases) | 用于直接预览 [Duilib](https://github.com/duilib/duilib) 界面布局文件 (.xml)
 [EnhancedPreview](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview) v1 | 2026-04-19 | [Link](https://github.com/ChouDan6/QuickLook.Plugin.EnhancedPreview/releases/tag/AutoLoad) | 用于为指定类型文件配置自动重载及窗口位置
