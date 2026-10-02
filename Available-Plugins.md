@@ -40,11 +40,12 @@ Plugin | Last Update | DL | Description
 [SvgaViewer](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer) v1.0 | 2025-08-27 | [Link](https://github.com/yancongya/QuickLook.Plugin.SvgaViewer/releases) | Preview SVGA animation files (`.svga`) with full 1.x/2.x support. / 预览 SVGA 动画文件 (`.svga`)，完整支持 1.x/2.x 格式
 [ComfyWebpViewer](https://github.com/swankywu/QuickLook.Plugin.ComfyWebpViewer) v1.0.0 | 2026-09-01 | [Link](https://github.com/swankywu/QuickLook.Plugin.ComfyWebpViewer/releases) | Preview ComfyUI-generated WebP (static / lossless / animated) with embedded prompt & workflow metadata; bypasses QuickLook's exiv2 XML crash on ComfyUI files.
 [SnpViewer](https://github.com/riverstill/quicklook-plugin-snpviewer)  v1.0.0 | 2026-09-08 | [Link](https://github.com/riverstill/quicklook-plugin-snpviewer/releases) | Preview Touchstone S-parameter files (`.s1p`–`.s8p`, `.snp`, `.ts`) with OxyPlot frequency-response charts. / 空格预览 Touchstone S 参数文件频响曲线
-[PbpViewer](https://github.com/Xalk07/QuickLook.Plugin.PbpViewer)  v1.0.3 | 2026-09-21 | [Link](https://github.com/Xalk07/QuickLook.Plugin.PbpViewer/releases) | Preview `.pbp` file. (`EBOOT.PBP`). Used in Sony PSP, PS3 consoles.
+[PbpViewer](https://github.com/Xalk07/QuickLook.Plugin.PbpViewer)  v1.0.4 | 2026-10-02 | [Link](https://github.com/Xalk07/QuickLook.Plugin.PbpViewer/releases) | Preview `.pbp` file. (`EBOOT.PBP`). Used in Sony PSP, PS3 consoles.
 [StickyPosition](https://github.com/bencsmartucph/QuickLook.Plugin.StickyPosition) v1.1.0 | 2026-09-17 | [Link](https://github.com/bencsmartucph/QuickLook.Plugin.StickyPosition/releases) | Remembers the preview window's position and size per file type and opens it there with no jump. Drag once to set; ⋯ menu to lock or forget.
-[IsoViewer](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer)  v1.0.0 | 2026-09-23 | [Link](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer/releases) | Preview `.iso` file. `PSP Game/Video/Audio UMD` metadata + file tree; other `ISOs` show file tree.
+[IsoViewer](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer)  v1.0.1 | 2026-10-02 | [Link](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer/releases) | Preview `.iso` file. `PSP Game/Video/Audio UMD` metadata + file tree; other `ISOs` show file tree.
 [BlenderViewer](https://github.com/miguelo96/QuickLook.Plugin.Blender)  v1.0.0 | 2026-09-24 | [Link](https://github.com/miguelo96/QuickLook.Plugin.Blender/releases) | Preview Blender (`.blend`, `.blend1`) files with automatic HD rendering, caching, and smooth zoom/pan.
 [SlbViewer](https://github.com/HexTTX/QuickLook.Plugin.SlbViewer) v1.0.0 | 2026-10-02 | [Link](https://github.com/HexTTX/QuickLook.Plugin.SlbViewer/releases) | Preview AutoCAD Slide (`.sld`) and Slide Library (`.slb`) files / 空格预览 AutoCAD 幻灯片与幻灯片库文件
+
 _If you have developed a new plugin, feel free to add it here._
 
 ## List of legacy plugins
