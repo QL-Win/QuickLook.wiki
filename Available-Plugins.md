@@ -1,6 +1,7 @@
 ## List of plugins
 Plugin | Last Update | DL | Description
 ------ | --------- | :----------: | -----------
+[DuckDbViewer](https://github.com/AhmedAredah/QuickLook.Plugin.DuckDbViewer) v0.1.0 | 2026-10-05 | [Link](https://github.com/AhmedAredah/QuickLook.Plugin.DuckDbViewer/releases) | Preview data files with an embedded DuckDB engine: Parquet (`.parquet`, `.parq`), DuckDB databases (`.duckdb`, `.ddb`, `.db`) and SQLite databases (`.sqlite`, `.sqlite3`, `.db3`, `.db`). Browse tables and views, sort and filter by column values, view the schema, and export to CSV, Parquet or JSON. Supports dark mode.
 [OfficeViewer](https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer) v6 | 2025-12-18| [Link](https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer/releases) | View Office formats **without installing MS Office**
 [PdfViewer-Native](https://github.com/QL-Win/QuickLook.Plugin.PdfViewer-Native) v2 | 2025-05-29 | [Link](https://github.com/QL-Win/QuickLook.Plugin.PdfViewer-Native/releases) | View the PDF files with WebView2
 [ShapefileViewer](https://github.com/emako/QuickLook.Plugin.ShapefileViewer) v2 | 2026-05-12 | [Link](https://github.com/emako/QuickLook.Plugin.ShapefileViewer/releases) | Preview ESRI `.shp` Shapefiles
