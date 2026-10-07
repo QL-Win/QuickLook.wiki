@@ -46,6 +46,7 @@ Plugin | Last Update | DL | Description
 [IsoViewer](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer)  v1.0.1 | 2026-10-02 | [Link](https://github.com/Xalk07/QuickLook.Plugin.IsoViewer/releases) | Preview `.iso` file. `PSP Game/Video/Audio UMD` metadata + file tree; other `ISOs` show file tree.
 [BlenderViewer](https://github.com/miguelo96/QuickLook.Plugin.Blender)  v1.0.0 | 2026-09-24 | [Link](https://github.com/miguelo96/QuickLook.Plugin.Blender/releases) | Preview Blender (`.blend`, `.blend1`) files with automatic HD rendering, caching, and smooth zoom/pan.
 [SlbViewer](https://github.com/HexTTX/QuickLook.Plugin.SlbViewer) v1.0.0 | 2026-10-02 | [Link](https://github.com/HexTTX/QuickLook.Plugin.SlbViewer/releases) | Preview AutoCAD Slide (`.sld`) and Slide Library (`.slb`) files / 空格预览 AutoCAD 幻灯片与幻灯片库文件
+[StepViewer](https://github.com/Mostafa214/QuickLook.Plugin.StepViewer) v1.0.0 | 2026-10-03 | [Link](https://github.com/Mostafa214/QuickLook.Plugin.StepViewer/releases) | High-performance 3D CAD preview for `.step` and `.stp` files with interactive Smart Measure and Multi-Body Assembly Tree.
 
 _If you have developed a new plugin, feel free to add it here._
 
