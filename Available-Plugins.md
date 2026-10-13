@@ -48,6 +48,7 @@ Plugin | Last Update | DL | Description
 [PlaylistNav](https://github.com/Fuziongg/QuickLook.Plugin.PlaylistNav) v1.0.0 | 2026-10-09 | [Link](https://github.com/Fuziongg/QuickLook.Plugin.PlaylistNav/releases) | Adds Previous/Next buttons to the audio and video player to go through the files in the same folder.
 [SrtViewer](https://github.com/Fuziongg/QuickLook.Plugin.SrtViewer) v1.0.0 | 2026-10-09 | [Link](https://github.com/Fuziongg/QuickLook.Plugin.SrtViewer/releases) | Preview `.srt` subtitle files as a readable list of cues with start and end times.
 [VrmViewer](https://github.com/Fuziongg/QuickLook.Plugin.VrmViewer) v1.0.0 | 2026-10-09 | [Link](https://github.com/Fuziongg/QuickLook.Plugin.VrmViewer/releases) | Preview `.vrm` avatars as a textured 3D model turning around, with the name, author and license from the VRM metadata.
+[QuickEdit](https://github.com/bencsmartucph/QuickLook.Plugin.QuickEdit) v1.0.0 | 2026-10-13 | [Link](https://github.com/bencsmartucph/QuickLook.Plugin.QuickEdit/releases) | Edit Markdown text in place in the preview: double-click rendered text, type, Ctrl+S to save. Keeps formatting and line endings.
 
 _If you have developed a new plugin, feel free to add it here._
 
