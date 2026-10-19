@@ -49,7 +49,7 @@ Plugin | Last Update | DL | Description
 [SrtViewer](https://github.com/Fuziongg/QuickLook.Plugin.SrtViewer) v1.0.0 | 2026-10-09 | [Link](https://github.com/Fuziongg/QuickLook.Plugin.SrtViewer/releases) | Preview `.srt` subtitle files as a readable list of cues with start and end times.
 [VrmViewer](https://github.com/Fuziongg/QuickLook.Plugin.VrmViewer) v1.0.0 | 2026-10-09 | [Link](https://github.com/Fuziongg/QuickLook.Plugin.VrmViewer/releases) | Preview `.vrm` avatars as a textured 3D model turning around, with the name, author and license from the VRM metadata.
 [QuickEdit](https://github.com/bencsmartucph/QuickLook.Plugin.QuickEdit) v1.0.0 | 2026-10-13 | [Link](https://github.com/bencsmartucph/QuickLook.Plugin.QuickEdit/releases) | Edit Markdown text in place in the preview: double-click rendered text, type, Ctrl+S to save. Keeps formatting and line endings.
-
+[AudioViewer](https://github.com/nielsr2/QuickLook.Plugin.AudioViewer) v1.6.1 | 2026-10-19 | [Link](https://github.com/nielsr2/QuickLook.Plugin.AudioViewer/releases) | Preview audio files (`.wav` `.mp3` `.flac` `.ogg` `.oga` `.m4a` `.aac` `.wma` `.aif` `.aiff`) with playback: waveform with playhead and vertical zoom, a linear/log/mel spectrogram with frequency/time axes, colorbar and hover readout (time, note, level), embedded tags and cover art, multichannel support, light/dark theme
 _If you have developed a new plugin, feel free to add it here._
 
 ## List of legacy plugins
