@@ -51,6 +51,7 @@ Plugin | Last Update | DL | Description
 [QuickEdit](https://github.com/bencsmartucph/QuickLook.Plugin.QuickEdit) v1.0.0 | 2026-10-13 | [Link](https://github.com/bencsmartucph/QuickLook.Plugin.QuickEdit/releases) | Edit Markdown text in place in the preview: double-click rendered text, type, Ctrl+S to save. Keeps formatting and line endings.
 [AudioViewer](https://github.com/nielsr2/QuickLook.Plugin.AudioViewer) v1.6.1 | 2026-10-19 | [Link](https://github.com/nielsr2/QuickLook.Plugin.AudioViewer/releases) | Preview audio files (`.wav` `.mp3` `.flac` `.ogg` `.oga` `.m4a` `.aac` `.wma` `.aif` `.aiff`) with playback: waveform with playhead and vertical zoom, a linear/log/mel spectrogram with frequency/time axes, colorbar and hover readout (time, note, level), embedded tags and cover art, multichannel support, light/dark theme
 [SphereViewer](https://github.com/McBenac/QuickLook.Plugin.SphereViewer) v1.0.0 | 2026-10-19 | [Link](https://github.com/McBenac/QuickLook.Plugin.SphereViewer/releases) | Preview 360° photos and videos as an interactive sphere: equirectangular `.jpg` (GPano XMP) and Insta360 `.insp`, `.insv` (via its `.lrv`) and `.lrv`, stitched on the fly with a level horizon
+[ThreeMFViewer](https://github.com/Natlab3d/QuickLook.Plugin.ThreeMFViewer) v0.1 | 2026-10-20 | [Link](https://github.com/Natlab3d/QuickLook.Plugin.ThreeMFViewer/releases/tag/v0.1) | Preview local `.3mf`, `.bambu` and `.bambustudio` 3D models with stored filament colours.
 
 _If you have developed a new plugin, feel free to add it here._
 
