@@ -52,6 +52,7 @@ Plugin | Last Update | DL | Description
 [AudioViewer](https://github.com/nielsr2/QuickLook.Plugin.AudioViewer) v1.6.1 | 2026-10-19 | [Link](https://github.com/nielsr2/QuickLook.Plugin.AudioViewer/releases) | Preview audio files (`.wav` `.mp3` `.flac` `.ogg` `.oga` `.m4a` `.aac` `.wma` `.aif` `.aiff`) with playback: waveform with playhead and vertical zoom, a linear/log/mel spectrogram with frequency/time axes, colorbar and hover readout (time, note, level), embedded tags and cover art, multichannel support, light/dark theme
 [SphereViewer](https://github.com/McBenac/QuickLook.Plugin.SphereViewer) v1.0.0 | 2026-10-19 | [Link](https://github.com/McBenac/QuickLook.Plugin.SphereViewer/releases) | Preview 360° photos and videos as an interactive sphere: equirectangular `.jpg` (GPano XMP) and Insta360 `.insp`, `.insv` (via its `.lrv`) and `.lrv`, stitched on the fly with a level horizon
 [ThreeMFViewer](https://github.com/Natlab3d/QuickLook.Plugin.ThreeMFViewer) v0.1 | 2026-10-20 | [Link](https://github.com/Natlab3d/QuickLook.Plugin.ThreeMFViewer/releases/tag/v0.1) | Preview local `.3mf`, `.bambu` and `.bambustudio` 3D models with stored filament colours.
+[GpxViewer](https://github.com/McBenac/QuickLook.Plugin.GpxViewer) v1.0.0 | 2026-10-21 | [Link](https://github.com/McBenac/QuickLook.Plugin.GpxViewer/releases) | Preview `.gpx` tracks, routes and waypoints on a map (OpenStreetMap, satellite or a plain grid with no downloads), with date, distance, duration and an elevation profile
 
 _If you have developed a new plugin, feel free to add it here._
 
