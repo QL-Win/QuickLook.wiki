@@ -1,4 +1,4 @@
-## List of plugins
+### List of plugins
 Plugin | Last Update | DL | Description
 ------ | --------- | :----------: | -----------
 [OfficeViewer](https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer) v6 | 2025-12-18| [Link](https://github.com/QL-Win/QuickLook.Plugin.OfficeViewer/releases) | View Office formats **without installing MS Office**
@@ -8,7 +8,7 @@ Plugin | Last Update | DL | Description
 [ApkViewer](https://github.com/canheo136/QuickLook.Plugin.ApkViewer) v1.3.6 | 2026-06-03 | [Link](https://github.com/canheo136/QuickLook.Plugin.ApkViewer/releases) | Preview Android package `.apk`
 [FitsViewer](https://github.com/siyu6974/QuickLook.Plugin.FitsViewer) v1.0 | 2024-01-12 | [Link](https://github.com/siyu6974/QuickLook.Plugin.FitsViewer/releases) | Preview astrophotography FITS image (`.fits`, `.fit`)
 [FolderViewer](https://github.com/adyanth/QuickLook.Plugin.FolderViewer) v1.2 | 2021-01-04 | [Link](https://github.com/adyanth/QuickLook.Plugin.FolderViewer/releases) | Preview content inside folders
-[FolderViewer-Everything](https://github.com/xingxuan-cat/QuickLook.Plugin.FolderViewer.For.Everything) v1.0 | 2026-07-22 | [Link](https://github.com/xingxuan-cat/QuickLook.Plugin.FolderViewer.For.Everything) | An optimized version of [FolderViewer](https://github.com/adyanth/QuickLook.Plugin.FolderViewer) with Everything integration. (AI-generated code)
+[FolderViewer-Everything](https://github.com/xingxuan-cat/QuickLook.Plugin.FolderViewer.For.Everything) v2.1.1 | 2026-07-22 | [Link](https://github.com/xingxuan-cat/QuickLook.Plugin.FolderViewer.For.Everything) | An optimized version of [FolderViewer](https://github.com/adyanth/QuickLook.Plugin.FolderViewer) with Everything integration. (AI-generated code)
 [TorrentViewer](https://github.com/Cologler/QuickLook.Plugin.TorrentViewer) v0.2.0 | 2023-04-11 | [Link](https://github.com/Cologler/QuickLook.Plugin.TorrentViewer/releases) | Preview `.torrent` file
 [JupyterNotebookViewer](https://github.com/zhangkaihua88/QuickLook.Plugin.JupyterNotebookViewer) v1.0 | 2022-05-26 | [Link](https://github.com/zhangkaihua88/QuickLook.Plugin.JupyterNotebookViewer/releases) | Preview `.ipynb` file
 [GraphvizDotViewer](https://github.com/springmaple/QuickLook.Plugin.GraphvizDotViewer) v1.0.0 | 2022-05-29 | [Link](https://github.com/springmaple/QuickLook.Plugin.GraphvizDotViewer/releases) | Preview `.dot` file
