@@ -53,6 +53,7 @@ Plugin | Last Update | DL | Description
 [SphereViewer](https://github.com/McBenac/QuickLook.Plugin.SphereViewer) v1.0.0 | 2026-10-19 | [Link](https://github.com/McBenac/QuickLook.Plugin.SphereViewer/releases) | Preview 360° photos and videos as an interactive sphere: equirectangular `.jpg` (GPano XMP) and Insta360 `.insp`, `.insv` (via its `.lrv`) and `.lrv`, stitched on the fly with a level horizon
 [ThreeMFViewer](https://github.com/Natlab3d/QuickLook.Plugin.ThreeMFViewer) v0.1 | 2026-10-20 | [Link](https://github.com/Natlab3d/QuickLook.Plugin.ThreeMFViewer/releases/tag/v0.1) | Preview local `.3mf`, `.bambu` and `.bambustudio` 3D models with stored filament colours.
 [GpxViewer](https://github.com/McBenac/QuickLook.Plugin.GpxViewer) v1.0.0 | 2026-10-21 | [Link](https://github.com/McBenac/QuickLook.Plugin.GpxViewer/releases) | Preview `.gpx` tracks, routes and waypoints on a map (OpenStreetMap, satellite or a plain grid with no downloads), with date, distance, duration and an elevation profile
+[Rhino3dmViewer](https://github.com/Lech-S/QuickLook.Plugin.Rhino3dmViewer) v1.0.2 (preview) | 2026-10-29 | [Link](https://github.com/Lech-S/QuickLook.Plugin.Rhino3dmViewer/releases/tag/v1.0.2) | Offline Rhino `.3dm` previews with layers, object visibility, automatic object colors and section planes. **Preview**; Breps/extrusions need saved display meshes. Windows desktop integration still under validation.
 
 _If you have developed a new plugin, feel free to add it here._
 
