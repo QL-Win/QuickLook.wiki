@@ -76,6 +76,8 @@ _If you have developed a new plugin, feel free to add it here._
 | ~~[ShapefileViewer](https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer) v1.0.1~~ | ~~2019-01-12~~ | ~~[Link](https://github.com/birderyu/QuickLook.Plugin.ShapefileViewer/releases)~~ | ~~Preview ESRI `.shp` Shapefiles~~                           |
 | ~~[IDManViewer](https://github.com/emako/QuickLook.Plugin.IDManViewer) v1~~ | ~~2025-4-29~~ | ~~[Link](https://github.com/emako/QuickLook.Plugin.IDManViewer/releases)~~ | ~~Preview the Internet Download Manager (IDM) queue file.~~ ‼️QuickLook now has built-in IDMan support, so this plugin is no longer needed.‼️ |
 | ~~[SqliteViewer](https://github.com/heicycyu/QuickLook.Plugin.SqliteViewer) v0.2~~ | ~~2025-04-29~~ | ~~[Link](https://github.com/heicycyu/QuickLook.Plugin.SqliteViewer/releases)~~ | ~~无需安装 SQLite 工具即可预览 SQLite 文件. No need to install any SQLite tools to preview SQLite files.~~ ‼️QuickLook now has a built-in database viewer for SQLite, so this plugin is no longer needed.‼️ |
+[AlphaVideoViewer](https://github.com/yancongya/QuickLook.Plugin.AlphaVideoViewer) v1.0.0 | 2026-10-29 | [Link](...) | Preview live-stream gift/effect transparent videos (alpha/RGB-split .mp4/.mov/.m4v) with true transparency: Tencent VAP vapc metadata direct read, pixel self-check fallback. / 预览直播礼物/特效透明视频…
+[PluginManager](https://github.com/yancongya/QuickLook.Plugin.PluginManager) v1.0.0 | 2026-10-29 | [Link](...) | Manage installed plugins, install/update from this catalog, view configs & logs, and repair QuickLook. / 管理已安装插件…
 
 ## How to install or upgrade a plugin
 
