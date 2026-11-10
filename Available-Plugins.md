@@ -57,6 +57,7 @@ Plugin | Last Update | DL | Description
 [AlphaVideoViewer](https://github.com/yancongya/QuickLook.Plugin.AlphaVideoViewer) v1.0.0 | 2026-10-29 | [Link](https://github.com/yancongya/QuickLook.Plugin.AlphaVideoViewer/releases) | Preview live-stream gift/effect transparent videos (alpha/RGB-split `.mp4`/`.mov`/`.m4v`) with true transparency: Tencent VAP `vapc` metadata direct read, pixel self-check fallback. / 预览直播礼物/特效透明视频（Alpha/RGB 拼接 MP4/MOV/M4V）真实透明合成：腾讯 VAP vapc 元数据直读 + 像素自检兜底
 [PluginManager](https://github.com/yancongya/QuickLook.Plugin.PluginManager) v1.0.0 | 2026-10-29 | [Link](https://github.com/yancongya/QuickLook.Plugin.PluginManager/releases) | Manage installed plugins, install/update from this catalog, view configs & logs, and repair QuickLook. / 管理已安装插件、从本目录安装与更新、查看配置与异常日志、修复 QuickLook
 _If you have developed a new plugin, feel free to add it here._
+[ThreeDViewer](https://github.com/Sisyphe42/QuickLook.Plugin.ThreeDViewer) v1.0.0 | 2026-11-10 | [Link](https://github.com/Sisyphe42/QuickLook.Plugin.ThreeDViewer/releases) | Preview 3D models (`.glb` `.gltf` `.fbx` `.obj` `.stl` `.ply` `.3ds` `.dae` `.off` `.x3d` `.3mf`) with mouse rotate/pan/zoom, glTF PBR materials, node & bone animation playback, and a dark/light theme background
 
 ## List of legacy plugins
 
