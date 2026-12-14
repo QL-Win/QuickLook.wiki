@@ -11,15 +11,30 @@ Note that any plugin must be under the `QuickLook.Plugin` namespace and has the 
 
 QuickLook has been proven to work with [these](File-Managers) File Managers out of the box.
 Other file managers might be configured to use QuickLook.
+
+### Recommended: QuickLook SDK (protocol 2)
+
+For application authors, use the official [[SDK]] (C / C++ / C# / Rust). It drives the preview window over [interop protocol 2](Interop-Protocol), with automatic fallback to older QuickLook builds.
+
+Typical wiring:
+
+| In your application | Call |
+| --- | --- |
+| Space on the focused item | toggle |
+| Selection changed | switch |
+| Esc while a preview is open | close |
+
+See [[SDK]] for language samples and smoke examples, and [[Interop Protocol]] for the wire format (including PowerShell / Python snippets).
+
+### Hotkey / helper (no code)
+
 - MSI and ZIP versions:
-  * Assign a custom hotkey that fires event `QuickLook.exe "c:\a\path\here"`
+  * Assign a custom hotkey that fires `QuickLook.exe "c:\a\path\here"`
 - MSI, ZIP and Windows Store versions:
   * Download the helper: [Bridge.zip](https://github.com/QL-Win/QuickLook/files/3929358/Bridge.zip) (compiled EXE & source code).
   * Assign a custom hotkey that calls `Bridge.exe "c:\a\path\here"`.
 
-### For developers
-
-Get the code sample from https://github.com/QL-Win/QuickLook/issues/557 or the above `Bridge.zip`.
+Legacy notes and older samples: https://github.com/QL-Win/QuickLook/issues/557
 
 ## Build the code yourself
 

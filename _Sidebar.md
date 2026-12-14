@@ -18,6 +18,8 @@
 - [[Command Line]]
 - [[Deployment Topics]]
 - [[Develop, build and integrate]]
+- [[SDK]]
+- [[Interop Protocol]]
 - [[View App Exception Log]]
 - [[View App Crash Details]]
 - [[How to uninstall]]
