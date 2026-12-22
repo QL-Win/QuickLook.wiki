@@ -23,6 +23,7 @@
  - Total Commander (setup explained [here](Total-Commander))
  - XYplorer (setup explained [here](XYplorer))
  - Double Commander (setup explained [here](Double-Commander))
+ - [Sigma File Manager](Sigma-File-Manager) (install the Sigma.QuickLook extension)
  - [Tablacus](https://tablacus.github.io/explorer_en.html) (simply install the QuickLook addon)
 
 ***
