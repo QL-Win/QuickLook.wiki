@@ -13,6 +13,7 @@ QuickLook is standing on shoulders of several open-source libraries, named
  - [markdown-it](https://github.com/markdown-it/markdown-it): markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
  - [Meta.Vlc](https://github.com/higankanshi/Meta.Vlc): Meta.Vlc is a LibVlc wrapper for WPF
  - [MSGReader](https://sicos1977.github.io/MSGReader/): C# Outlook MSG file reader without the need for Outlook
+ - [OpenSW](https://github.com/cehaho/OpenSW)
  - [PDFium](https://pdfium.googlesource.com/pdfium/): A fast PDF renderer by Google
  - [PDFiumSharp](https://github.com/ArgusMagnus/PDFiumSharp): .NET wrapper around Google's PDFium library
  - [PreviewHandlerHost](http://www.brad-smith.info/blog/archives/79): IPreviewHandler Revisited
