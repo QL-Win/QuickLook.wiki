@@ -13,6 +13,7 @@
   - [[File Pilot]]
   - [[Sigma File Manager]]
   - [[Dolphin]]
+  - [[Q-Dir]]
 # Advanced
 - [[Advanced configurations]]
 - [[Command Line]]
