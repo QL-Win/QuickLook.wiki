@@ -6,6 +6,7 @@
  - Everything (requires Everything to be installed as a service and not be run as admin)
  - Directory Opus
  - [Q-Dir](Q-Dir) — Select one file in the active pane and press <kbd>Space</kbd> to preview it. QuickLook reads the selection without using the clipboard.
+ - [DeskBox](DeskBox) (since QuickLook 4.6.0) — Select a file in a box and press <kbd>Space</kbd> to preview it.
  - [Filezo](https://www.conceptworld.com/Filezo)
  - [Files](https://www.microsoft.com/store/apps/9NGHP3DX8HDX)
  - [RX Explorer](https://www.microsoft.com/store/productId/9N88QBQKF2RS) (since RX Explorer v4.6.0)

@@ -14,6 +14,7 @@
   - [[Sigma File Manager]]
   - [[Dolphin]]
   - [[Q-Dir]]
+  - [[DeskBox]]
 # Advanced
 - [[Advanced configurations]]
 - [[Command Line]]
