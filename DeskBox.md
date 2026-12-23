@@ -1,4 +1,4 @@
-QuickLook 4.6.0 and later support DeskBox without any extra setup. Select a file in a box and press <kbd>Space</kbd> to preview it. Press <kbd>Space</kbd> again to close the preview.
+QuickLook 4.6.0 and later support [DeskBox](https://github.com/Tianyu199509/DeskBox) without any extra setup. Select a file in a box and press <kbd>Space</kbd> to preview it. Press <kbd>Space</kbd> again to close the preview.
 
 ### Troubleshooting
 
