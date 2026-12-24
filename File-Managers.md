@@ -17,7 +17,7 @@
 
 ### File managers that need a bit of configuration
 
-**Note:** Due to the limitation of Windows Sandbox, these managers need an additional tool to work with the Store version of QuickLook. Click [here](Develop,-build-and-integrate#integrating-with-file-managers) for details.
+If you use the Microsoft Store version of QuickLook and your file manager asks for a path to `QuickLook.exe`, see [how to set up the helper](Develop,-build-and-integrate#hotkey--helper-no-code). Arke connects directly to QuickLook.
 
  - [yazi](https://github.com/sxyazi/yazi) ( Just install the [plugin](https://github.com/pu-007/quicklook.yazi) )
  - [fman](https://fman.io/) (Just specify the path to `QuickLook.exe` on first use of <kbd>F3</kbd>)<sup>[2](#f2)</sup>.
@@ -27,6 +27,7 @@
  - Double Commander (setup explained [here](Double-Commander))
  - [Sigma File Manager](Sigma-File-Manager) (install the Sigma.QuickLook extension)
  - [Tablacus](https://tablacus.github.io/explorer_en.html) (simply install the QuickLook addon)
+ - [Arke](Arke) — Configure Arke to open QuickLook with <kbd>Space</kbd> and follow your selection.
 
 ***
 

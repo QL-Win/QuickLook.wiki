@@ -15,6 +15,7 @@
   - [[Dolphin]]
   - [[Q-Dir]]
   - [[DeskBox]]
+  - [[Arke]]
 # Advanced
 - [[Advanced configurations]]
 - [[Command Line]]
