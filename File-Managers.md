@@ -28,6 +28,7 @@ If you use the Microsoft Store version of QuickLook and your file manager asks f
  - [Sigma File Manager](Sigma-File-Manager) (install the Sigma.QuickLook extension)
  - [Tablacus](https://tablacus.github.io/explorer_en.html) (simply install the QuickLook addon)
  - [Arke](Arke) — Configure Arke to open QuickLook with <kbd>Space</kbd> and follow your selection.
+ - [Pulse](Pulse) — Install Pulse.QuickLook in Pulse to preview files with <kbd>Space</kbd> and browse them with the arrow keys.
 
 ***
 

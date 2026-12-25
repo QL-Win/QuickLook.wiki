@@ -16,6 +16,7 @@
   - [[Q-Dir]]
   - [[DeskBox]]
   - [[Arke]]
+  - [[Pulse]]
 # Advanced
 - [[Advanced configurations]]
 - [[Command Line]]
